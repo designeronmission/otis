@@ -11,7 +11,7 @@ const SPY = [
   {link: '#features',  from: () => document.documentElement.classList.contains('motion') ? spyTop('.journey') + innerHeight * 1.15 : spyTop('#features'), to: '#closer'},
   {link: '#how',       from: '#how',       to: '#perks'},      /* how it works, scores, offers */
   {link: '#foldscape', from: '#foldscape', to: '#devices'},    /* flip, fold, tablet, device tabs */
-  {link: '#help',      from: '#help'},
+  {link: '#why',       from: '#why'},
   {link: '#pricing',   from: '#pricing'},
   {link: '#faq',       from: '#faq'}
 ];
@@ -20,7 +20,7 @@ const SPY_PROBE = .35;   /* the reading line, as a share of the screen height fr
 function spyTop(sel) {const el = document.querySelector(sel); return el ? el.getBoundingClientRect().top + scrollY : NaN;}
 
 (() => {
-  const links = [...document.querySelectorAll('.hdr nav a, .hdr-panel a')];
+  const links = [...document.querySelectorAll('.hdr nav a, .hdr-panel a')].filter(a => !a.classList.contains('btn'));
   const start = it => typeof it.from === 'function' ? it.from() : spyTop(it.from);
   const end = it => {const el = document.querySelector(it.to || it.from); return el ? el.getBoundingClientRect().bottom + scrollY : NaN;};
   let queued = false, shown;

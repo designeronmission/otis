@@ -13,6 +13,7 @@
   /* links: anything left empty shows as "coming soon" */
   const ok = u => /^https:\/\//.test(u || '') || /^mailto:/.test(u || '');
   function linkList(ul, items) {
+    if (!ul) return;   /* the footer now builds its own lists in js/site-extras.js */
     ul.append(...Object.entries(items).map(([name, url]) => {
       const li = document.createElement('li');
       if (ok(url)) {const a = document.createElement('a'); a.href = url; a.textContent = name; a.rel = 'noopener'; li.append(a);}
@@ -24,9 +25,7 @@
   linkList($('#legal'), {'Privacy policy': SITE.privacyUrl, 'Terms of use': SITE.termsUrl});
   linkList($('#support'), {'Contact support': SITE.supportUrl});
   linkList($('#support-foot'), {'Contact support': SITE.supportUrl});
-  linkList($('#support-contact'), {'Contact support': SITE.supportUrl});
-  $$('#support-contact .pending').forEach(l => l.style.color = '#7d8aa3');
-  if (SITE.supportHours) {['#hours2', '#hours-foot'].forEach(id => {const h = $(id); h.textContent = 'Support hours: ' + SITE.supportHours; h.hidden = false;});}
+  if (SITE.supportHours) {['#hours-foot'].forEach(id => {const h = $(id); if (!h) return; h.textContent = 'Support hours: ' + SITE.supportHours; h.hidden = false;});}
 
   /* tabs (WAI-ARIA tab pattern: arrows, Home, End) */
   function selectTab(root, id, focus) {
@@ -55,11 +54,11 @@
   if (dualH.matches || dualV.matches) selectTab($('#devices [data-tabs]'), 'dual'); */
 
   /* header: menu and scroll progress */
+  /* the menu button and panel are Bootstrap's collapse (data-bs-toggle="collapse" in index.html) */
   const mb = $('#menu-btn'), mp = $('#hdr-panel');
-  const setMenu = o => {mp.classList.toggle('open', o); mb.setAttribute('aria-expanded', o);};
-  mb.addEventListener('click', () => setMenu(!mp.classList.contains('open')));
-  mp.addEventListener('click', e => {if (e.target.closest('a')) setMenu(false);});
-  addEventListener('keydown', e => {if (e.key === 'Escape' && mp.classList.contains('open')) {setMenu(false); mb.focus();} });
+  const menu = bootstrap.Collapse.getOrCreateInstance(mp, {toggle: false});
+  mp.addEventListener('click', e => {if (e.target.closest('a')) menu.hide();});
+  addEventListener('keydown', e => {if (e.key === 'Escape' && mp.classList.contains('show')) {menu.hide(); mb.focus();} });
   const hb = $('#hdr-bar');
   addEventListener('scroll', () => {
     const m = document.documentElement.scrollHeight - innerHeight; hb.style.transform = 'scaleX(' + (m > 0 ? scrollY / m : 0) + ')';
@@ -410,7 +409,9 @@
     if (id === 'home') return 0;
     if (motion && id === 'features') return cardScroll(0);
     if (motion && id === 'get') return topOf(finale) + finale.offsetHeight - vh;
-    return topOf(document.getElementById(id));
+    /* phones: stop just below the fixed header so the section heading is not hidden under it */
+    const off = innerWidth <= 900 ? Math.round(document.getElementById('hdr').offsetHeight - document.getElementById('hdr-panel').offsetHeight) : 0;   /* bar height, without the open menu panel */
+    return topOf(document.getElementById(id)) - off;
   }
   $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
     if (a.id === 'cta') return;

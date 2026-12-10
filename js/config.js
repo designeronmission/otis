@@ -10,6 +10,32 @@ const SITE = {
   socials: {Instagram: '', Facebook: '', LinkedIn: ''}
 };
 
+/* ===== EDIT YOUR FOOTER HERE (each line is [name, full https:// link]) ===== */
+const FOOTER_COMPANY = [
+  ['About Us', 'https://www.paiio.com/index.html#about'],
+  ['How it Works', 'https://www.paiio.com/index.html#how-it-works'],
+  ['Benefits', 'https://www.paiio.com/index.html#benefits'],
+  ['FAQs', 'https://www.paiio.com/index.html#faq'],
+  ['Contact Us', 'https://www.paiio.com/contact.html'],
+  ['Delete Account', 'https://www.paiio.com/delete-account.html']
+];
+const FOOTER_LEGAL = [
+  ['Terms of Use', 'https://www.paiio.com/termsofuse.html'],
+  ['Privacy Policy', 'https://www.paiio.com/privacypolicy.html'],
+  ['Opt Out Request', 'https://www.paiio.com/opt_out_form.html'],
+  ['California Privacy Policy', 'https://www.paiio.com/california_privacy_policy.html'],
+  ['Cancellation Policy', 'https://www.paiio.com/cancellation_policy.html'],
+  ['Cookie Policy', 'https://www.paiio.com/cookie_policy.html']
+];
+/* bottom-right links; leave a link empty and the name shows as plain text */
+const FOOTER_BAR = [
+  ['Terms of Use', 'https://www.paiio.com/termsofuse.html'],
+  ['Privacy Policy', 'https://www.paiio.com/privacypolicy.html'],
+  ['EWA Agreement', '']
+];
+/* social icons (no text): paste your page links here, an empty one shows the icon without a link */
+const FOOTER_SOCIALS = {Instagram: '', Facebook: '', X: '', YouTube: ''};
+
 /* ===== EDIT YOUR PRICING HERE ===== */
 const PRICING = {
   price: '$19.99',            /* monthly membership; also used in the FAQ answers */

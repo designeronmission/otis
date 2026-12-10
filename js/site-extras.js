@@ -8,14 +8,27 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const okUrl = u => /^https:\/\//.test(u || '') || /^mailto:/.test(u || '');
 
-  /* ----- footer legal links (a link left empty shows as "coming soon") ----- */
-  const legal = $('#ft-legal');
-  if (legal && typeof FOOTER_LEGAL !== 'undefined') {
-    FOOTER_LEGAL.forEach(([name, url]) => {
+  /* ----- footer lists (a link left empty shows as plain text) ----- */
+  const fill = (ul, list) => {
+    if (!ul || !Array.isArray(list)) return;
+    list.forEach(([name, url]) => {
       const li = document.createElement('li');
       if (okUrl(url)) {const a = document.createElement('a'); a.href = url; a.textContent = name; a.rel = 'noopener'; li.append(a);}
       else {li.className = 'pending'; li.textContent = name + ' (coming soon)';}
-      legal.append(li);
+      ul.append(li);
+    });
+  };
+  if (typeof FOOTER_COMPANY !== 'undefined') fill($('#ft-company'), FOOTER_COMPANY);
+  if (typeof FOOTER_LEGAL !== 'undefined') fill($('#ft-legal'), FOOTER_LEGAL);
+  /* social icons: the icon turns into a link once its address is filled in FOOTER_SOCIALS */
+  if (typeof FOOTER_SOCIALS !== 'undefined') {
+    $$('#ft-social [data-soc]').forEach(li => {
+      const url = FOOTER_SOCIALS[li.dataset.soc], s = $('.soc', li);
+      if (!okUrl(url) || !s) return;
+      const a = document.createElement('a');
+      a.className = 'soc'; a.href = url; a.rel = 'noopener'; a.target = '_blank';
+      a.setAttribute('aria-label', li.dataset.soc); a.innerHTML = s.innerHTML;
+      s.replaceWith(a);
     });
   }
   const bar = $('#ft-bar-links');

@@ -2,7 +2,7 @@
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const mk = (tag, cls, attrs) => {const e = document.createElement(tag); if (cls) e.className = cls; if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); return e;};
-  const support = /^(https?:\/\/|mailto:)/i.test(SITE.supportUrl || '') ? SITE.supportUrl : '#help';
+  const support = /^(https?:\/\/|mailto:)/i.test(SITE.supportUrl || '') ? SITE.supportUrl : '#faq';
   const fill = h => h.replace(/\{support\}/g, support).replace(/\{price\}/g, PRICING.price);
 
   /* pricing */
@@ -13,40 +13,27 @@
   };
   card('pr-main', 'Membership', PRICING.price, PRICING.per, '<ul class="pr-list">' + PRICING.includes.map(i => '<li>' + i + '</li>').join('') + '</ul><p class="pr-small">' + PRICING.small + '</p>', true);
 
-  /* faq */
-  const tabs = $('#fq-tabs'), panes = $('#fq-panes'), tabEls = [];
-  const show = i => tabEls.forEach((t, k) => {
-    const on = k === i; t.classList.toggle('active', on); t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
-    $('#' + t.getAttribute('aria-controls')).hidden = !on;
-  });
+  /* faq: Bootstrap nav-pills (vertical tabs) + Bootstrap accordion, built from the FAQ list in js/config.js */
+  const tabs = $('#fq-tabs'), panes = $('#fq-panes');
   FAQ.forEach((cat, i) => {
-    const t = mk('button', 'fq-tab', {type: 'button', role: 'tab', id: 'fq-tab-' + cat.id, 'aria-controls': 'fq-pane-' + cat.id, 'aria-selected': 'false', tabindex: '-1'});
+    const on = i === 0, pid = 'fq-pane-' + cat.id, tid = 'fq-tab-' + cat.id, accId = 'fq-acc-' + cat.id;
+    const t = mk('button', 'nav-link fq-tab' + (on ? ' active' : ''), {type: 'button', role: 'tab', id: tid, 'data-bs-toggle': 'pill', 'data-bs-target': '#' + pid, 'aria-controls': pid, 'aria-selected': on ? 'true' : 'false'});
     const name = mk('span'); name.textContent = cat.title; const n = mk('small'); n.textContent = cat.items.length; t.append(name, n);
-    t.addEventListener('click', () => show(i));
-    t.addEventListener('keydown', e => {
-      const k = {ArrowDown: i + 1, ArrowRight: i + 1, ArrowUp: i - 1, ArrowLeft: i - 1, Home: 0, End: FAQ.length - 1}[e.key];
-      if (k === undefined) return; e.preventDefault(); const j = (k + FAQ.length) % FAQ.length; show(j); tabEls[j].focus();
-    });
-    tabs.append(t); tabEls.push(t);
+    tabs.append(t);
 
-    const pane = mk('div', 'fq-pane', {role: 'tabpanel', id: 'fq-pane-' + cat.id, 'aria-labelledby': t.id});
+    const pane = mk('div', 'tab-pane fq-pane' + (on ? ' active' : ''), {role: 'tabpanel', id: pid, 'aria-labelledby': tid, tabindex: '0'});
     const h = mk('h3', 'fq-title'); h.textContent = cat.title; pane.append(h);
-    const acc = mk('div', 'fq-acc');
+    const acc = mk('div', 'accordion fq-acc', {id: accId});
     cat.items.forEach((qa, k) => {
-      const id = 'fq-' + cat.id + '-' + k, item = mk('div', 'fq-item');
-      const hq = mk('h4'), b = mk('button', 'fq-q', {type: 'button', id: id + '-q', 'aria-expanded': 'false', 'aria-controls': id}); b.textContent = qa[0]; hq.append(b);
-      const a = mk('div', 'fq-a', {id: id, role: 'region', 'aria-labelledby': id + '-q'});
-      const inner = mk('div', 'fq-a-in'), body = mk('div', 'fq-a-body'); body.innerHTML = fill(qa[1]); inner.append(body); a.append(inner);
-      b.addEventListener('click', () => {
-        const open = item.classList.contains('open');
-        acc.querySelectorAll('.fq-item.open').forEach(o => {o.classList.remove('open'); o.querySelector('.fq-q').setAttribute('aria-expanded', 'false');});
-        if (!open) {item.classList.add('open'); b.setAttribute('aria-expanded', 'true');}
-      });
+      const id = 'fq-' + cat.id + '-' + k, open = on && k === 0, item = mk('div', 'accordion-item fq-item');
+      const hq = mk('h4', 'accordion-header');
+      const b = mk('button', 'accordion-button fq-q' + (open ? '' : ' collapsed'), {type: 'button', id: id + '-q', 'data-bs-toggle': 'collapse', 'data-bs-target': '#' + id, 'aria-expanded': open ? 'true' : 'false', 'aria-controls': id});
+      b.textContent = qa[0]; hq.append(b);
+      const a = mk('div', 'accordion-collapse collapse fq-a' + (open ? ' show' : ''), {id: id, role: 'region', 'aria-labelledby': id + '-q', 'data-bs-parent': '#' + accId});
+      const body = mk('div', 'accordion-body fq-a-body'); body.innerHTML = fill(qa[1]); a.append(body);
       item.append(hq, a); acc.append(item);
     });
     pane.append(acc); panes.append(pane);
   });
-  show(0);
-  const first = $('#fq-pane-' + FAQ[0].id + ' .fq-item'); if (first) {first.classList.add('open'); first.querySelector('.fq-q').setAttribute('aria-expanded', 'true');}
   $('#fq-support-desc').textContent = 'Have a question, need help with your account, or just want to say hello?' + (SITE.supportHours ? ' Our support team is happy to help.' : ' Our support team is available Monday through Friday, 9:00 AM to 6:00 PM ET.');
 })();

@@ -1012,11 +1012,10 @@ a {
   font-size: 1.12rem
 }
 
-.two {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: clamp(28px, 5vw, 72px);
-  align-items: center
+/* two-column rows: Bootstrap .row + .col-lg-6 (stacks below 901px); only the gap is set here */
+.two-row {
+  --bs-gutter-x: clamp(28px, 5vw, 72px);
+  --bs-gutter-y: clamp(28px, 5vw, 72px)
 }
 
 .how,
@@ -1030,12 +1029,9 @@ a {
   color: var(--grey)
 }
 
+/* Bootstrap: .row.row-cols-1.row-cols-lg-3.g-4 */
 .steps {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-  margin-top: 48px
+  margin-top: calc(48px - var(--bs-gutter-y))
 }
 
 .step {
@@ -1155,11 +1151,9 @@ a {
   max-width: 46em
 }
 
+/* Bootstrap: .row.row-cols-1.row-cols-lg-2.g-4 */
 .offers {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
-  margin-top: 44px
+  margin-top: calc(44px - var(--bs-gutter-y))
 }
 
 .offer {
@@ -1226,10 +1220,6 @@ a {
 
 .faq .lead {
   color: #cbd7ec
-}
-
-.faq .two {
-  align-items: start
 }
 
 .sticky {
@@ -1548,9 +1538,6 @@ footer.foot {
 
 @media(max-width:900px) {
 
-  .steps,
-  .offers,
-  .two,
   .dl {
     grid-template-columns: 1fr
   }
@@ -1656,11 +1643,23 @@ footer.foot {
   padding-top: env(safe-area-inset-top)
 }
 
+/* Bootstrap: <nav class="navbar navbar-expand-lg"> with .navbar-brand, .navbar-collapse and .navbar-nav */
+.hdr {
+  color: #fff
+}
+
 .hdr-in {
-  display: grid;
-  grid-template-columns: auto 1fr auto;
+  --bs-navbar-color: currentColor;
+  --bs-navbar-hover-color: currentColor;
+  --bs-navbar-active-color: var(--orange-hi);
+  --bs-navbar-nav-link-padding-x: 14px;
+  --bs-navbar-padding-x: 0;
+  --bs-navbar-padding-y: 0;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 12px;
+  justify-content: flex-start;
+  column-gap: 12px;
+  row-gap: 0;
   max-width: 1280px;
   margin: 0 auto;
   padding: 10px var(--pad)
@@ -1668,6 +1667,8 @@ footer.foot {
 
 .hdr .brand {
   display: flex;
+  margin: 0;
+  padding: 0;
   border-radius: 9px
 }
 
@@ -1676,13 +1677,16 @@ footer.foot {
   width: auto
 }
 
-.hdr nav {
-  display: flex;
-  justify-content: center;
+/* desktop: the links sit centred between the logo and the buttons */
+.hdr-panel {
+  justify-content: center
+}
+
+.hdr-panel .navbar-nav {
   gap: 2px
 }
 
-.hdr nav a {
+.hdr .nav-link {
   position: relative;
   text-decoration: none;
   font-size: .95rem;
@@ -1693,7 +1697,7 @@ footer.foot {
   align-items: center
 }
 
-.hdr nav a::after {
+.hdr .nav-link::after {
   content: "";
   position: absolute;
   left: 14px;
@@ -1705,15 +1709,15 @@ footer.foot {
   transition: transform .25s
 }
 
-.hdr nav a:hover::after,
-.hdr nav a.active::after,
-.hdr nav a[aria-current="true"]::after {
+.hdr .nav-link:hover::after,
+.hdr .nav-link.active::after,
+.hdr .nav-link[aria-current="true"]::after {
   transform: scaleX(1)
 }
 
 /* active link, set by js/scrollspy.js while you scroll */
-.hdr nav a.active,
-.hdr nav a[aria-current="true"] {
+.hdr .nav-link.active,
+.hdr .nav-link[aria-current="true"] {
   color: var(--orange-hi)
 }
 
@@ -1745,7 +1749,8 @@ footer.foot {
 }
 
 .hdr-menu {
-  display: none;
+  display: inline-flex;
+  align-items: center;
   min-height: 44px;
   min-width: 44px;
   padding: 0 14px;
@@ -1768,47 +1773,42 @@ footer.foot {
   transform-origin: 0 50%
 }
 
-.hdr-panel {
-  display: none;
-  padding: 6px var(--pad) 18px;
-  max-width: 1280px;
-  margin: 0 auto
-}
+/* phones and tablets: the links collapse into a panel under the bar (Bootstrap collapse) */
+@media(max-width:900px) {
+  .hdr-in {
+    flex-wrap: wrap;
+    justify-content: space-between
+  }
 
-.hdr-panel.open {
-  display: grid;
-  gap: 4px
-}
+  .hdr-panel {
+    flex-basis: 100%
+  }
 
-.hdr-panel a {
-  padding: 14px 12px;
-  border-radius: 12px;
-  text-decoration: none;
-  font-weight: 700;
-  min-height: 48px;
-  background: rgba(255, 255, 255, .06)
-}
+  .hdr-panel .navbar-nav {
+    display: grid;
+    gap: 4px;
+    padding: 16px 0 8px
+  }
 
-.hdr-panel a.active,
-.hdr-panel a[aria-current="true"] {
-  background: rgba(255, 108, 1, .18);
-  color: var(--orange-hi)
-}
+  .hdr .nav-link {
+    display: block;
+    padding: 14px 12px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    min-height: 48px;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, .06)
+  }
 
-@media(max-width:860px) {
-
-  .hdr nav,
-  .hdr-help {
+  .hdr .nav-link::after {
     display: none
   }
 
-  .hdr-menu {
-    display: inline-flex;
-    align-items: center
-  }
-
-  .hdr-in {
-    grid-template-columns: auto 1fr
+  .hdr .nav-link.active,
+  .hdr .nav-link[aria-current="true"] {
+    background: rgba(255, 108, 1, .18);
+    color: var(--orange-hi)
   }
 
   .hdr-act {
@@ -2157,10 +2157,10 @@ footer.foot {
   max-width: 26em
 }
 
+/* Bootstrap: .row.row-cols-2.row-cols-lg-5 */
 .ft-cols {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 28px;
+  --bs-gutter-x: 28px;
+  --bs-gutter-y: 28px;
   padding: 36px 0
 }
 
@@ -2230,15 +2230,9 @@ footer.foot {
   color: #9fb0cf
 }
 
-@media(max-width:900px) {
-  .ft-cols {
-    grid-template-columns: 1fr 1fr
-  }
-}
-
 @media(max-width:420px) {
-  .ft-cols {
-    grid-template-columns: 1fr
+  .ft-cols.row>* {
+    width: 100%
   }
 }
 
@@ -2257,8 +2251,8 @@ footer.foot {
 
 /* Fold: unfolded, near-square inner screen */
 @media(min-width:600px) and (max-width:960px) and (max-aspect-ratio:13/10) {
-  .two {
-    grid-template-columns: 1fr 1fr
+  .two-row>.col-lg-6 {
+    width: 50%
   }
 
   .sticky {
@@ -2274,8 +2268,8 @@ footer.foot {
     padding: 16px
   }
 
-  .ft-cols {
-    grid-template-columns: repeat(3, 1fr)
+  .ft-cols.row>* {
+    width: 33.3333%
   }
 }
 
@@ -2301,13 +2295,13 @@ footer.foot {
 /* Tablet */
 @media(min-width:768px) and (max-width:1180px) and (pointer:coarse) {
 
-  .hdr nav a,
+  .hdr .nav-link,
   .tabs [role=tab],
   .btn {
     min-height: 52px
   }
 
-  .hdr nav a {
+  .hdr .nav-link {
     padding-inline: 16px
   }
 }
@@ -2318,8 +2312,10 @@ footer.foot {
     --hinge: calc(env(viewport-segment-left 1 0, 50vw) - env(viewport-segment-right 0 0, 50vw))
   }
 
+  /* the bar behaves like the phone layout: logo on the left screen, Menu and button on the right */
   .hdr-in {
-    grid-template-columns: env(viewport-segment-width 0 0, 50vw) 1fr;
+    flex-wrap: wrap;
+    justify-content: space-between;
     padding-inline: 0
   }
 
@@ -2327,37 +2323,67 @@ footer.foot {
     margin-left: var(--pad)
   }
 
-  .hdr nav {
-    display: none
-  }
-
   .hdr-help {
-    display: none
+    display: none !important
   }
 
   .hdr-menu {
-    display: inline-flex;
-    align-items: center
+    display: inline-flex !important
+  }
+
+  .hdr-panel.navbar-collapse {
+    display: none !important;
+    flex-basis: 100%;
+    padding-inline: var(--pad)
+  }
+
+  .hdr-panel.navbar-collapse.show,
+  .hdr-panel.navbar-collapse.collapsing {
+    display: block !important
+  }
+
+  .hdr-panel .navbar-nav {
+    display: grid;
+    gap: 4px;
+    padding: 16px 0 8px
+  }
+
+  .hdr .nav-link {
+    display: block;
+    padding: 14px 12px;
+    border-radius: 12px;
+    font-weight: 700;
+    min-height: 48px;
+    background: rgba(255, 255, 255, .06)
+  }
+
+  .hdr .nav-link::after {
+    display: none
   }
 
   .hdr-act {
     margin-right: var(--pad);
-    justify-self: end
+    margin-left: auto
   }
 
-  .dev-panel,
-  .two,
-  .ft-cols {
+  .dev-panel {
     column-gap: var(--hinge);
     grid-template-columns: 1fr 1fr
+  }
+
+  .two-row,
+  .ft-cols,
+  .fq-layout,
+  .pr-layout {
+    --bs-gutter-x: var(--hinge)
+  }
+
+  .two-row>.col-lg-6 {
+    width: 50%
   }
 
   .help-grid {
     column-gap: var(--hinge);
-    grid-template-columns: 1fr 1fr
-  }
-
-  .ft-cols {
     grid-template-columns: 1fr 1fr
   }
 
@@ -2376,7 +2402,7 @@ footer.foot {
 }
 
 @media(prefers-reduced-motion:reduce) {
-  .hdr nav a::after {
+  .hdr .nav-link::after {
     transition: none
   }
 
@@ -3073,20 +3099,49 @@ footer.foot {
   color: var(--orange-hi)
 }
 
+/* Bootstrap: .row with .col-lg-auto (categories) and .col-lg (answers) */
 .fq-layout {
-  display: grid;
-  grid-template-columns: minmax(250px, 330px) 1fr;
-  gap: clamp(24px, 4vw, 60px);
-  align-items: start;
-  margin-top: 38px
+  --bs-gutter-x: clamp(24px, 4vw, 60px);
+  --bs-gutter-y: 20px;
+  margin-top: calc(38px - var(--bs-gutter-y))
 }
 
-.fq-layout[data-side=right] {
-  grid-template-columns: 1fr minmax(250px, 330px)
+@media(min-width:901px) {
+  .fq-side {
+    width: calc(330px + var(--bs-gutter-x))
+  }
 }
 
-.fq-layout[data-side=right] .fq-tabs {
-  order: 2
+/* Bootstrap nav-pills, coloured with the site's palette through Bootstrap's own variables */
+.fq-tabs {
+  --bs-nav-pills-border-radius: 16px;
+  --bs-nav-pills-link-active-bg: var(--orange);
+  --bs-nav-pills-link-active-color: var(--ink);
+  --bs-nav-link-color: #e6edf8;
+  --bs-nav-link-hover-color: #e6edf8;
+  --bs-nav-link-padding-x: 16px;
+  --bs-nav-link-padding-y: 10px
+}
+
+/* Bootstrap accordion, flattened to the site's look through its variables */
+.fq-acc {
+  --bs-accordion-bg: transparent;
+  --bs-accordion-color: currentColor;
+  --bs-accordion-border-width: 0;
+  --bs-accordion-border-radius: 0;
+  --bs-accordion-inner-border-radius: 0;
+  --bs-accordion-btn-padding-x: 0;
+  --bs-accordion-btn-padding-y: 20px;
+  --bs-accordion-btn-color: currentColor;
+  --bs-accordion-btn-bg: transparent;
+  --bs-accordion-btn-icon: none;
+  --bs-accordion-btn-active-icon: none;
+  --bs-accordion-btn-icon-transform: none;
+  --bs-accordion-btn-focus-box-shadow: none;
+  --bs-accordion-active-color: currentColor;
+  --bs-accordion-active-bg: transparent;
+  --bs-accordion-body-padding-x: 0;
+  --bs-accordion-body-padding-y: 0
 }
 
 .fq-tabs {
@@ -3100,6 +3155,7 @@ footer.foot {
 }
 
 .fq-tab {
+  transition: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -3144,10 +3200,6 @@ footer.foot {
   margin-bottom: 8px
 }
 
-.fq-pane[hidden] {
-  display: none
-}
-
 .fq-item {
   border-bottom: 1px solid rgba(255, 255, 255, .16)
 }
@@ -3186,32 +3238,31 @@ footer.foot {
   transition: background-color .2s
 }
 
-.fq-item.open .fq-q::after {
+.fq-q:not(.collapsed)::after {
   content: "\2212";
   background: var(--orange);
   color: var(--ink)
+}
+
+.accordion-button.fq-q:not(.collapsed)::after {
+  content: "\2212";
+  background: var(--orange);
+  color: var(--ink);
+  transform: none
+}
+
+.fq-q:focus-visible,
+.fq-tab:focus-visible {
+  outline: 3px solid var(--orange-hi);
+  outline-offset: 3px;
+  box-shadow: none
 }
 
 .fq-q:hover::after {
   background: rgba(255, 108, 1, .4)
 }
 
-.fq-a {
-  display: grid;
-  grid-template-rows: 0fr;
-  visibility: hidden;
-  transition: grid-template-rows .3s ease, visibility 0s .3s
-}
-
-.fq-item.open .fq-a {
-  grid-template-rows: 1fr;
-  visibility: visible;
-  transition: grid-template-rows .3s ease, visibility 0s 0s
-}
-
-.fq-a-in {
-  overflow: hidden
-}
+/* the answer opens with Bootstrap's collapse (height transition) */
 
 .fq-a-body {
   padding: 0 56px 22px 0;
@@ -3261,21 +3312,12 @@ footer.foot {
   margin-top: 12px
 }
 
-@media(max-width:860px) {
-
-  .fq-layout,
-  .fq-layout[data-side=right] {
-    grid-template-columns: 1fr;
-    gap: 20px
-  }
-
-  .fq-layout[data-side=right] .fq-tabs {
-    order: 0
-  }
+@media(max-width:900px) {
 
   .fq-tabs {
     position: static;
     display: flex;
+    flex-wrap: nowrap;
     overflow-x: auto;
     max-height: none;
     padding-bottom: 8px;
@@ -3298,23 +3340,12 @@ footer.foot {
 }
 
 @media(horizontal-viewport-segments: 2) {
-
-  .fq-layout,
-  .fq-layout[data-side=right] {
-    grid-template-columns: 1fr 1fr;
-    column-gap: var(--hinge)
+  .fq-side {
+    width: 50%
   }
 
   .pr-grid {
     column-gap: var(--hinge)
-  }
-}
-
-@media(prefers-reduced-motion: reduce) {
-
-  .fq-a,
-  .fq-item.open .fq-a {
-    transition: none
   }
 }
 
@@ -3424,10 +3455,6 @@ html.mo-on .mo-rv.in {
   background: #fff;
   color: var(--navy);
   overflow: hidden
-}
-
-.ewa .two {
-  align-items: center
 }
 
 .ewa h2 {
@@ -3664,12 +3691,6 @@ html.mo-on .ew-card:not(.in) .ew-limit {
   }
 }
 
-@media(max-width:860px) {
-  .ewa .two {
-    grid-template-columns: 1fr
-  }
-}
-
 /* ===== v5: Why Use Otis ===== */
 .why {
   background: radial-gradient(60% 40% at 85% 0%, rgba(255, 108, 1, .18), transparent 70%), #021536;
@@ -3693,20 +3714,11 @@ html.mo-on .ew-card:not(.in) .ew-limit {
   max-width: 32em
 }
 
+/* Bootstrap: .row.g-4 with .col-12 .col-sm-6 .col-lg-4 (cards 1-3) and .col-lg-6 (cards 4-5); gap set to 20px */
 .why-grid {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 20px;
-  margin-top: 52px
-}
-
-.why-grid>li {
-  grid-column: span 2
-}
-
-.why-grid>li:nth-child(n+4) {
-  grid-column: span 3
+  --bs-gutter-x: 20px;
+  --bs-gutter-y: 20px;
+  margin-top: calc(52px - var(--bs-gutter-y))
 }
 
 .why-card {
@@ -3783,31 +3795,6 @@ html.mo-on .ew-card:not(.in) .ew-limit {
   position: relative;
   margin-top: 10px;
   color: #cbd7ec
-}
-
-@media(max-width:900px) {
-  .why-grid {
-    grid-template-columns: repeat(2, 1fr)
-  }
-
-  .why-grid>li,
-  .why-grid>li:nth-child(n+4) {
-    grid-column: span 1
-  }
-
-  .why-grid>li:last-child {
-    grid-column: span 2
-  }
-}
-
-@media(max-width:560px) {
-  .why-grid {
-    grid-template-columns: 1fr
-  }
-
-  .why-grid>li:last-child {
-    grid-column: span 1
-  }
 }
 
 /* ===== v5: Everything you need, all in one place (marketplace) ===== */
@@ -3918,12 +3905,22 @@ html.mo-on .ew-card:not(.in) .ew-limit {
 }
 
 /* ===== v5: pricing mockups ===== */
+/* Bootstrap: .row.align-items-center with .col-lg-5 (price card) and .col-lg-7 (phone mockup) */
 .pr-layout {
-  display: grid;
-  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
-  gap: clamp(28px, 5vw, 72px);
-  align-items: center;
-  margin-top: 34px
+  --bs-gutter-x: clamp(28px, 5vw, 72px);
+  --bs-gutter-y: clamp(28px, 5vw, 72px);
+  margin-top: calc(34px - var(--bs-gutter-y))
+}
+
+/* column widths = .85fr / 1.15fr of the space left after the gap */
+@media(min-width:901px) {
+  .pr-layout>.col-lg-5 {
+    width: calc(.425 * (100% - 2 * var(--bs-gutter-x)) + var(--bs-gutter-x))
+  }
+
+  .pr-layout>.col-lg-7 {
+    width: calc(.575 * (100% - 2 * var(--bs-gutter-x)) + var(--bs-gutter-x))
+  }
 }
 
 .pr-layout .pr-grid {
@@ -4083,10 +4080,6 @@ html.mo-on .pr-mock:not(.in) .pm-in {
 }
 
 @media(max-width:900px) {
-  .pr-layout {
-    grid-template-columns: 1fr
-  }
-
   .pr-mock {
     max-width: 480px
   }
@@ -4103,12 +4096,6 @@ html.mo-on .pr-mock:not(.in) .pm-in {
   .pm-ck {
     width: 28px;
     height: 28px
-  }
-}
-
-@media(horizontal-viewport-segments: 2) {
-  .pr-layout {
-    column-gap: var(--hinge)
   }
 }
 
@@ -4213,5 +4200,283 @@ html.mo-on .pr-mock:not(.in) .pm-in {
   html.mo-on .ew-card:not(.in) .ew-limit {
     opacity: 1 !important;
     transform: none !important
+  }
+}
+
+/* ===== Mobile: stop the pricing mockup's overhanging chips from widening the page ===== */
+.pricing {
+  overflow-x: clip
+}
+
+/* ===== Bootstrap layer: containers and buttons =====
+   Bootstrap's .container-xl replaces the old .wrap (full width up to 1200px, no side padding: the section pads it).
+   Bootstrap's .btn is kept and the site's two colours are set through Bootstrap's own button variables. */
+.container-xl {
+  --bs-gutter-x: 0
+}
+
+.btn {
+  --bs-btn-padding-x: 26px;
+  --bs-btn-padding-y: 0;
+  --bs-btn-font-family: RB, system-ui, sans-serif;
+  --bs-btn-font-size: 1rem;
+  --bs-btn-font-weight: 700;
+  --bs-btn-line-height: 1;
+  --bs-btn-border-width: 2px;
+  --bs-btn-border-radius: 99px;
+  --bs-btn-color: inherit;
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: transparent;
+  --bs-btn-hover-color: var(--bs-btn-color);
+  --bs-btn-hover-bg: var(--bs-btn-bg);
+  --bs-btn-hover-border-color: var(--bs-btn-border-color);
+  --bs-btn-active-color: var(--bs-btn-hover-color);
+  --bs-btn-active-bg: var(--bs-btn-hover-bg);
+  --bs-btn-active-border-color: var(--bs-btn-hover-border-color)
+}
+
+.btn-p {
+  --bs-btn-color: var(--ink);
+  --bs-btn-bg: var(--orange);
+  --bs-btn-hover-bg: var(--orange-hi)
+}
+
+.btn-o {
+  --bs-btn-color: #fff;
+  --bs-btn-border-color: rgba(255, 255, 255, .5);
+  --bs-btn-hover-bg: rgba(255, 255, 255, .1)
+}
+
+.btn-k {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--ink)
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--orange-hi);
+  outline-offset: 3px;
+  box-shadow: none
+}
+
+/* "What is Earned Wage Access" stays one column up to 860px, even on near-square foldable screens (as before) */
+@media(max-width:860px) {
+  .ewa .two-row>.col-lg-6 {
+    width: 100%
+  }
+}
+
+
+/* ===== v6: hamburger menu, Get Otis inside the menu, markers, small-screen stages, footer ===== */
+
+/* no list markers anywhere (How your advance works, Why Use Otis, and every other list) */
+ul,
+ol,
+summary {
+  list-style: none
+}
+
+li::marker,
+summary::marker {
+  content: none;
+  font-size: 0
+}
+
+summary::-webkit-details-marker {
+  display: none
+}
+
+/* menu button is a hamburger icon; it turns into a cross while the menu is open */
+.hdr-menu {
+  justify-content: center;
+  padding: 0 11px
+}
+
+.burger {
+  display: grid;
+  gap: 5px;
+  width: 22px
+}
+
+.burger i {
+  display: block;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform .25s ease, opacity .2s ease
+}
+
+.hdr-menu[aria-expanded="true"] .burger i:nth-child(1) {
+  transform: translateY(7px) rotate(45deg)
+}
+
+.hdr-menu[aria-expanded="true"] .burger i:nth-child(2) {
+  opacity: 0
+}
+
+.hdr-menu[aria-expanded="true"] .burger i:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg)
+}
+
+/* the Get Otis button inside the menu: hidden except on phones and small tablets (up to 768px) */
+.hdr .nav-cta {
+  display: none
+}
+
+@media(max-width:768px) {
+  .hdr .hdr-cta {
+    display: none
+  }
+
+  .hdr .nav-cta {
+    display: block;
+    padding-top: 8px
+  }
+
+  .hdr .nav-cta .btn {
+    display: flex;
+    width: 100%;
+    min-height: 48px;
+    justify-content: center;
+    align-items: center
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .burger i {
+    transition: none
+  }
+}
+
+/* very small screens (320px down to 275px, such as a fold cover screen):
+   in the flip, fold and tablet stages the device stays on top and the text sits below it, so the text never covers the device.
+   The scroll animations are the same, only the order changes. */
+@media(max-width:320px) {
+  .pin-in {
+    padding-top: 64px;
+    padding-bottom: 84px   /* keeps the text clear of the round back-to-top button */
+  }
+
+  .pin-grid {
+    min-height: calc(100svh - 148px)
+  }
+
+  .pin-copy {
+    align-self: end;
+    transform: translateY(calc((1 - var(--s, 0)) * 24px))
+  }
+
+  .pin-copy h3 {
+    font-size: 1.2rem;
+    line-height: 1.2;
+    margin: 6px 0
+  }
+
+  .pin-copy>p {
+    font-size: .84rem;
+    line-height: 1.45
+  }
+
+  .pin-vis {
+    --dh: clamp(150px, 31svh, 300px);
+    --lift: 15svh;
+    align-self: center
+  }
+
+  .pin[data-stage=fold] .pin-vis {
+    --dh: min(clamp(150px, 31svh, 300px), calc((100vw - 2 * var(--pad)) / .86))
+  }
+
+  .mover {
+    gap: 12px;
+    transform: translateY(calc(var(--s, 0) * var(--lift) * -1)) scale(calc(1 - .14 * var(--s, 0)))
+  }
+
+  .fstate {
+    padding: 6px 12px;
+    font-size: .8rem
+  }
+
+  /* still (no pin) layout: picture first, text under it */
+  .nopin .pin-vis {
+    grid-column: 1;
+    grid-row: 1
+  }
+
+  .nopin .pin-copy {
+    grid-row: 2;
+    align-self: start
+  }
+}
+
+/* footer: logo + text + social icons, then Contact Us, Company, Legal & Compliance */
+.ft-top-r {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+  max-width: 26em
+}
+
+.ft-top-r p {
+  max-width: none
+}
+
+.ft-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px
+}
+
+.ft-social .soc {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, .28);
+  color: #e6edf8;
+  text-decoration: none;
+  transition: background .2s, border-color .2s, color .2s, transform .2s
+}
+
+.ft-social a.soc:hover,
+.ft-social a.soc:focus-visible {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--ink);
+  transform: translateY(-3px)
+}
+
+.ft-social a.soc:focus-visible {
+  outline: 3px solid var(--orange-hi);
+  outline-offset: 3px
+}
+
+.ft-cols3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px
+}
+
+@media(min-width:600px) {
+  .ft-cols3 {
+    grid-template-columns: 1fr 1fr
+  }
+}
+
+@media(min-width:901px) {
+  .ft-cols3 {
+    grid-template-columns: 1.3fr 1fr 1fr
+  }
+}
+
+@media(horizontal-viewport-segments:2) {
+  .ft-cols3 {
+    column-gap: var(--hinge)
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .ft-social .soc {
+    transition: none
   }
 }
