@@ -2166,8 +2166,8 @@ footer.foot {
 
 .ft-cols h2 {
   font: 700 .8rem/1 RB, sans-serif;
-  letter-spacing: .14em;
-  text-transform: uppercase;
+/*   letter-spacing: .14em;
+  text-transform: uppercase; */
   color: var(--orange-hi);
   margin-bottom: 16px
 }
