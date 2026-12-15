@@ -9,8 +9,8 @@ const headerHTML = `
         <li class="nav-item"><a class="nav-link" href="index.html#how">How it works</a></li>
         <li class="nav-item"><a class="nav-link" href="index.html#features">Features</a></li>
         <li class="nav-item"><a class="nav-link" href="index.html#why">Why Otis</a></li>
-        <li class="nav-item"><a class="nav-link" href="index.html#faq">FAQ</a></li>
         <li class="nav-item"><a class="nav-link" href="index.html#pricing">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#faq">FAQ</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
       </ul>
       <a class="btn btn-primary mt-2 mt-lg-0 ms-lg-3" href="index.html#get">Get Otis</a>
