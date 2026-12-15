@@ -1,909 +1,526 @@
 <!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Otis</title>
-  <meta name="description"
-    content="Otis gives you earned wage access, plus budgeting, goals, insights and offers, all in one app.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Otis: Your pay, when you need it</title>
+  <meta name="description" content="Otis gives eligible members earned wage access, plus budgeting, goals, insights and offers, all in one app.">
   <meta name="theme-color" content="#021536">
-  <link rel="stylesheet" href="css/bootstrap.custom.min.css">
+  <link rel="icon" type="image/png" href="assets/fav-icon.png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/legal.css">
 </head>
-
-
 <body>
-  <a class="skip" href="#features">Skip to features</a>
+<a class="skip" href="#about">Skip to content</a>
 
-  <header class="hdr" id="hdr">
-    <nav class="hdr-in navbar navbar-expand-lg" aria-label="Main">
-      <a class="brand navbar-brand" href="#home" aria-label="Otis, has you covered. Home"><img data-img="logo" alt=""
-          width="520" height="348"></a>
-      <div class="hdr-act order-lg-3">
-        <a class="hdr-help d-none d-lg-inline-flex" href="#why">Why Otis</a>
-        <button class="hdr-menu d-lg-none" id="menu-btn" type="button" data-bs-toggle="collapse"
-          data-bs-target="#hdr-panel" aria-expanded="false" aria-controls="hdr-panel" aria-label="Menu"><span
-            class="burger" aria-hidden="true"><i></i><i></i><i></i></span></button>
-        <a class="btn btn-p hdr-cta" href="#get">Get Otis</a>
-      </div>
-      <div class="hdr-panel collapse navbar-collapse order-lg-2" id="hdr-panel">
-        <ul class="navbar-nav">
-          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
-          <li class="nav-item"><a class="nav-link" href="#how">How it works</a></li>
-          <li class="nav-item"><a class="nav-link" href="#why">Why Otis</a></li>
-          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
-          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
-          <li class="nav-item nav-cta"><a class="btn btn-p" href="#get">Get Otis</a></li>
+<main id="home">
+
+    <div id="header-placeholder"></div>
+
+<!-- ============ HERO (dark) ============ -->
+<header class="hero" data-bs-theme="dark" aria-labelledby="h-hero">
+  <div class="container">
+    <div class="row align-items-center g-5 mt-3">
+      <div class="col-lg-6 mt-1">
+        <p class="eyebrow">Earned wage access</p>
+        <h1 class="h-xl text-white mb-4" id="h-hero">Your <span class="text-nowrap">hard-earned</span> money. <span class="soft">On your schedule.</span></h1>
+        <p class="lead mb-4" style="max-width:34rem">Otis lets eligible members draw part of the pay they have already earned, before payday. Plan your month, save toward goals and find offers in the same app.</p>
+        <div class="d-flex flex-wrap gap-3 mb-4">
+          <a class="btn btn-primary btn-lg" href="#get">Get Otis</a>
+          <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
+        </div>
+        <ul class="checks list-unstyled d-flex flex-wrap gap-3 gap-md-4 mb-0">
+          <li><i class="bi bi-check-circle-fill"></i>No credit inquiry</li>
+          <li><i class="bi bi-check-circle-fill"></i>No interest on advances</li>
+          <li><i class="bi bi-check-circle-fill"></i>Bank-level encryption</li>
         </ul>
       </div>
-    </nav>
-    <div class="hdr-bar" id="hdr-bar" aria-hidden="true"></div>
-  </header>
-
-  <main>
-    <div class="journey" id="home">
-      <div class="stage">
-        <div class="bg-dark darkbg" hidden></div>
-        <div class="wash" aria-hidden="true" hidden></div>
-
-        <section class="hero darkbg" aria-labelledby="h-hero">
-          <div class="hero-copy">
-            <h1 id="h-hero">Your pay, when <br> You need it.</h1>
-            <p>Get earned wage access with Otis, then plan your month, save toward goals and find offers in the same
-              app.</p>
-            <div class="actions">
-              <a class="btn btn-p" href="#get">Get Otis</a>
-              <a class="btn btn-o" href="#features">See how it works</a>
-            </div>
-            <p class="hint" aria-hidden="true">Drag the phone to turn it.</p>
-          </div>
-          <div class="hero-slot">
-            <div class="grab" tabindex="0" role="img"
-              aria-label="3D phone showing the Otis dashboard with a cash advance limit of $200. Drag, or use the arrow keys, to turn it.">
-            </div>
-          </div>
-        </section>
-
-        <section class="features light" id="features" aria-labelledby="h-feat">
-          <div class="phrases" aria-hidden="true"><span>Cash early</span><span>Plan ahead</span><span>Stay
-              covered</span></div>
-          <h2 id="h-feat">Cash, plans and cover in one app</h2>
-          <ul class="deck">
-            <li class="card">
-              <div class="art a-phone"><img data-img="dash"
-                  alt="Otis dashboard: cash advance card with a qualified limit of $200, and a credit score gauge"
-                  width="756" height="1636"></div>
-              <div class="card-text">
-                <h3>Earned wage access</h3>
-                <p>Get a cash advance before payday. Repay in full to unlock the next limit, up to $200.</p>
-              </div>
-            </li>
-            <li class="card">
-              <div class="art"><img data-img="insights"
-                  alt="Otis Insights screen: financial health score of 74 out of 100" width="756" height="1636"></div>
-              <div class="card-text">
-                <h3>Insights</h3>
-                <p>A financial health score out of 100, built from cash flow, spending, balance, income and savings.</p>
-              </div>
-            </li>
-            <li class="card">
-              <div class="art"><img data-img="goals"
-                  alt="Otis Goals screen: total progress and an Emergency savings goal" width="756" height="1636"></div>
-              <div class="card-text">
-                <h3>Goals</h3>
-                <p>Set a target, track progress by goal or by account, and watch the due date.</p>
-              </div>
-            </li>
-            <li class="card">
-              <div class="art"><img data-img="budget"
-                  alt="Otis Budget screen: monthly summary and Bills, Wants and Needs categories" width="756"
-                  height="1636"></div>
-              <div class="card-text">
-                <h3>Budget</h3>
-                <p>Plan your month, group spending into Bills, Wants and Needs, and add transactions as you spend.</p>
-              </div>
-            </li>
-            <li class="card">
-              <div class="art"><img data-img="offers"
-                  alt="Otis Offers screen: All Offers and Handpicked tabs, with a Virtual Telehealth offer" width="756"
-                  height="1636"></div>
-              <div class="card-text">
-                <h3>Offers</h3>
-                <p>Browse offers by category, including health perks like Virtual Telehealth, or switch to Handpicked.
-                </p>
-              </div>
-            </li>
-          </ul>
-          <div class="controls" role="group" aria-label="Choose a feature card">
-            <button type="button" class="arrow" data-step="-1" aria-label="Previous feature">&#8249;</button>
-            <button type="button" class="dot" data-i="0">EWA</button>
-            <button type="button" class="dot" data-i="1">Insights</button>
-            <button type="button" class="dot" data-i="2">Goals</button>
-            <button type="button" class="dot" data-i="3">Budget</button>
-            <button type="button" class="dot" data-i="4">Offers</button>
-            <button type="button" class="arrow" data-step="1" aria-label="Next feature">&#8250;</button>
-          </div>
-        </section>
+      <div class="col-lg-6">
+        <div class="hero-mock">
+          <div class="glow" aria-hidden="true"></div>
+          <img class="phone-img phone-back" src="assets/phone-insights.webp" width="756" height="1636" alt="Otis Insights screen with a financial health score of 74 out of 100">
+          <img class="phone-img phone-main" src="assets/phone-dashboard.webp" width="756" height="1636" alt="Otis dashboard with a cash advance limit of $200 and a credit score gauge">
+          <div class="float-card fc-a"><img src="assets/card-health.webp" width="780" height="474" alt="Good financial health: 74 out of 100, with money in, money out and net flow"></div>
+          <div class="float-card fc-b delay"><img src="assets/card-limit.webp" width="780" height="169" alt="Qualified limit $200.00, available $0.00, to repay $75.00"></div>
+        </div>
       </div>
     </div>
+  </div>
+</header>
 
-    <section class="statement" aria-labelledby="h-st">
-      <div class="st-stage">
-        <canvas class="ring" aria-hidden="true"></canvas>
-        <h2 id="h-st"><span>Cover the gap</span> <span>before payday.</span></h2>
-      </div>
-    </section>
-
-    <section class="showcase" id="closer" aria-labelledby="h-sc">
-      <div class="sc-stage">
-        <div class="sc-head">
-          <h2 id="h-sc">A closer look</h2>
-          <p>Details from the Otis app. Amounts are sample data.</p>
-        </div>
-        <ul class="track">
-          <li class="slide s1" tabindex="0">
-            <div class="shot">
-              <div class="plx"></div><img data-img="c_cash"
-                alt="Otis Cash Advance: qualified limit $200, available $0, to repay $75. Limit steps $50 and $75 done, $100 in progress, $150 and $200 locked."
-                width="780" height="690">
-            </div>
-            <div class="slide-text">
-              <h3>Limits that step up</h3>
-              <p>Your limit moves from $50 toward $200. Repay your advance in full to unlock the next step.</p>
-            </div>
-          </li>
-          <li class="slide s2" tabindex="0">
-            <div class="shot">
-              <div class="plx"></div><img data-img="c_health"
-                alt="Good Financial Health: 74 out of 100, with money in, money out and net flow" width="780"
-                height="475">
-            </div>
-            <div class="slide-text">
-              <h3>A health score you can read</h3>
-              <p>See a score out of 100 with money in, money out and net flow beside it.</p>
-            </div>
-          </li>
-          <li class="slide s3" tabindex="0">
-            <div class="shot">
-              <div class="plx"></div><img data-img="c_goals"
-                alt="Goals total progress: $0.00 of $3500.00, with active goals, completed and total saved" width="780"
-                height="596">
-            </div>
-            <div class="slide-text">
-              <h3>Goals at a glance</h3>
-              <p>Total progress, active goals, completed goals and total saved, all in one card.</p>
-            </div>
-          </li>
-          <li class="slide s4" tabindex="0">
-            <div class="shot">
-              <div class="plx"></div><img data-img="c_budget"
-                alt="Monthly Summary with planned budget, actual spending and left to spend, above Bills, Wants and Needs tabs"
-                width="780" height="626">
-            </div>
-            <div class="slide-text">
-              <h3>Your month, planned</h3>
-              <p>Planned budget, actual spending and what's left to spend, with categories right below.</p>
-            </div>
-          </li>
-          <li class="slide s5" tabindex="0">
-            <div class="shot">
-              <div class="plx"></div><img data-img="c_offers"
-                alt="Virtual Telehealth offer: 24/7 access to board-certified physicians, with Prescription Drug, Lyric Virtual Urgent Care and Vitamins and Nutritional Supplements tags"
-                width="780" height="584">
-            </div>
-            <div class="slide-text">
-              <h3>Offers worth a look</h3>
-              <p>Health offers like Virtual Telehealth show what's included before you open them.</p>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec ewa" id="ewa" aria-labelledby="h-ewa">
-      <div class="container-xl">
-        <div class="row two-row align-items-center">
-          <div class="col-lg-6 ewa-copy">
-            <h2 id="h-ewa" class="mo-rv">What is Earned Wage Access?</h2>
-            <p class="mo-rv" style="--d:.1s">Earned Wage Access (EWA) is a modern financial wellness tool that offers
-              flexibility beyond the traditional pay cycle. It allows you to draw a portion of the money you have
-              already earned in your current pay period, bridging the gap between earned pay and payday.</p>
-            <h3 class="mo-rv" style="--d:.2s">Access Your Earned Wages Before Payday</h3>
-            <p class="mo-rv" style="--d:.3s">Otis helps eligible consumers access a portion of their earned but unpaid
-              wages. By reviewing your income and financial information, Otis determines how much may be available to
-              you before your next payday.</p>
-          </div>
-          <div class="col-lg-6">
-            <div class="ew-vis mo-rv" style="--d:.15s" role="img"
-              aria-label="Illustration of a 14-day pay period: nine days earned, five still to come, with a portion of earned pay available before payday">
-              <div class="ew-card mo-io">
-                <div class="ew-top"><span>Current pay period</span><span class="ew-tag">Sample illustration</span></div>
-                <div class="ew-days">
-                  <i class="e" style="--n:0"></i><i class="e" style="--n:1"></i><i class="e" style="--n:2"></i><i
-                    class="e" style="--n:3"></i><i class="e" style="--n:4"></i><i class="e" style="--n:5"></i><i
-                    class="e" style="--n:6"></i><i class="e" style="--n:7"></i><i class="e"
-                    style="--n:8"></i><i></i><i></i><i></i><i></i><i class="pay"></i>
-                </div>
-                <div class="ew-lbl"><span>Day 1</span><span>Payday</span></div>
-                <div class="ew-pop"><i class="ew-dot"></i><span>A portion of what you&#8217;ve already earned can be
-                    available before payday</span></div>
-                <div class="ew-limit"><img data-img="c_limit" alt="" width="780" height="169"></div>
-                <ul class="ew-key">
-                  <li class="k1">Earned so far</li>
-                  <li class="k2">Still to come</li>
-                  <li class="k3">Payday</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec how light" id="how" aria-labelledby="h-how">
-      <div class="container-xl">
-        <h2 id="h-how">How your advance works</h2>
-        <p class="lead">Your dashboard shows where you stand and what to do next.</p>
-        <ol class="steps row row-cols-1 row-cols-lg-3 g-4 list-unstyled">
-          <li class="col">
-            <div class="step h-100">
-              <div class="vis"><img data-img="c_limit" alt="Qualified limit $200.00, available $0.00, to repay $75.00"
-                  width="780" height="169"></div>
-              <h3><span class="num" aria-hidden="true">1</span>See your limit</h3>
-              <p>Your dashboard shows your qualified limit, what's available and what's left to repay.</p>
-            </div>
-          </li>
-          <li class="col">
-            <div class="step h-100">
-              <div class="vis"><img data-img="c_actions" alt="Details and Repay buttons" width="780" height="120"></div>
-              <h3><span class="num" aria-hidden="true">2</span>Repay in full</h3>
-              <p>Repay from the dashboard, with Details right beside it.</p>
-            </div>
-          </li>
-          <li class="col">
-            <div class="step h-100">
-              <div class="vis"><img data-img="c_ladder"
-                  alt="Repay your current advance in full to unlock $150. Steps: $50 and $75 done, $100 in progress, $150 and $200 locked."
-                  width="780" height="195"></div>
-              <h3><span class="num" aria-hidden="true">3</span>Unlock the next step</h3>
-              <p>Repaying your current advance in full unlocks the next limit, from $50 up to $200.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="sec score" id="score" aria-labelledby="h-score">
-      <div class="container-xl">
-        <div class="row two-row align-items-center">
-          <div class="col-lg-6">
-            <h2 id="h-score">Know where you stand</h2>
-            <p class="lead">Two scores sit inside the app, so you can see the full picture before you spend.</p>
-            <ul class="facts">
-              <li><b>Credit score</b><span>A gauge from 300 to 850, with a countdown to the next refresh.</span></li>
-              <li><b>Financial health</b><span>A score out of 100 from cash flow, spending, balance, income and
-                  savings.</span></li>
-              <li><b>Money in and out</b><span>See money in, money out and net flow for the period.</span></li>
-            </ul>
-            <p class="tagnote">Scores shown are sample data from the app.</p>
-          </div>
-          <div class="col-lg-6">
-            <div class="score-vis">
-              <img class="g" data-img="c_gauge"
-                alt="Credit score gauge from 300 to 850 showing 700, Your Score is Good, with a next refresh timer"
-                width="780" height="618">
-              <img class="b" data-img="c_bars"
-                alt="Financial health sub-scores: cash flow 68, spending 81, balance 72, income 78, savings 55"
-                width="780" height="400">
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec perks light" id="perks" aria-labelledby="h-perks">
-      <div class="container-xl">
-        <div class="head">
-          <h2 id="h-perks" class="mo-rv">Everything you need,<br>all in one place.</h2>
-          <p class="mk-note mo-rv" id="marketplace-disclosure" style="--d:.1s">Marketplace products and services may be
-            provided by independent third-party providers and are subject to their respective terms, eligibility
-            requirements and fees. Otis may receive compensation in connection with certain marketplace offerings.<a
-              href="#marketplace-disclosure" aria-label="Marketplace disclosure">*</a></p>
-        </div>
-        <div class="offers row row-cols-1 row-cols-lg-2 g-4">
-          <div class="col">
-            <article class="offer h-100"><span class="chip">Health</span>
-              <h3>Health & Telehealth</h3>
-              <p>24/7 virtual doctor visits, behavioral health, and prescription discounts.</p>
-              <img class="av" data-img="av1" alt="" width="240" height="240">
-            </article>
-          </div>
-
-          <div class="col">
-            <article class="offer h-100"><span class="chip">Auto</span>
-              <h3>Auto & Roadside</h3>
-              <p>Emergency assistance, mechanic hotlines, and major rental car discounts.</p>
-              <img class="av" data-img="av3" alt="" width="240" height="240">
-            </article>
-          </div>
-
-          <div class="col">
-            <article class="offer h-100"><span class="chip">Shopping</span>
-              <h3>Savings & Shopping</h3>
-              <p>Cash back on everyday purchases, entertainment, and travel bookings.</p>
-              <img class="av" data-img="av4" alt="" width="240" height="240">
-            </article>
-          </div>
-
-          <div class="col">
-            <article class="offer h-100"><span class="chip">Legal</span>
-              <h3>Legal & Finance</h3>
-              <p>Tax hotlines, financial coaching, and legal referral services.</p>
-              <img class="av" data-img="av5" alt="" width="240" height="240">
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="fx" id="foldscape" aria-labelledby="h-fx">
-      <div class="fx-head">
-        <h2 id="h-fx">Otis on every screen.</h2>
-        <p>Scroll to open each device and see how Otis fits it.</p>
-      </div>
-
-      <div class="pin" data-stage="flip" aria-labelledby="h-flip">
-        <div class="pin-in">
-          <div class="giant" aria-hidden="true">FLIP</div>
-          <div class="pin-grid">
-            <div class="pin-copy">
-              <p class="kick">Otis on flip phones</p>
-              <h3 id="h-flip">Your limit, one thumb away.</h3>
-              <p>Open the flip and the Otis dashboard fills the tall screen in one column: your qualified limit, what is
-                available and what is left to repay, with the Dashboard, Insights, Budget, Goals and Offers menu right
-                under your thumb.</p>
-              <ul class="ticks2">
-                <li>Limit, available and to repay on one card</li>
-                <li>Five-tab menu along the bottom, in thumb reach</li>
-              </ul>
-            </div>
-            <div class="pin-vis" role="img"
-              aria-label="A flip phone opening from closed to fully open, showing the Otis dashboard, as you scroll">
-              <div class="mover">
-                <div class="tilt">
-                  <div class="flipdev">
-                    <div class="fl-b">
-                      <div class="face fr">
-                        <div class="fxscr"><img data-img="f_dash" alt=""></div>
-                      </div>
-                    </div>
-                    <div class="fl-t">
-                      <div class="face fr">
-                        <div class="fxscr"><img data-img="f_dash" alt=""></div>
-                      </div>
-                      <div class="face bk cover"><i class="cam"></i><span class="mini"><img data-img="logo"
-                            alt=""></span></div>
-                    </div>
-                    <div class="crease"></div>
-                  </div>
-                </div>
-                <p class="fstate" data-state>Closed: cover screen</p>
-              </div>
-              <span class="fxchip c1">Bottom menu</span><span class="fxchip c2">Limit first</span><span class="fxhint"
-                aria-hidden="true">Scroll</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="pin" data-stage="fold" aria-labelledby="h-fold">
-        <div class="pin-in">
-          <div class="giant" aria-hidden="true">FOLD</div>
-          <div class="pin-grid">
-            <div class="pin-copy">
-              <p class="kick">Otis on fold phones</p>
-              <h3 id="h-fold">Quick on the cover. Complete inside.</h3>
-              <p>Use the cover screen for a quick look at your limit and Repay. Unfold to the near-square inner screen
-                and the advance card, with its limit steps, sits above your credit score gauge on a much bigger
-                canvas.</p>
-              <ul class="ticks2">
-                <li>Cover screen: your dashboard at a glance</li>
-                <li>Inner screen: limit steps and credit score together</li>
-              </ul>
-            </div>
-            <div class="pin-vis" role="img"
-              aria-label="A fold phone unfolding from the cover screen to the inner screen, showing the Otis dashboard, as you scroll">
-              <div class="mover">
-                <div class="tilt">
-                  <div class="folddev">
-                    <div class="fo-l">
-                      <div class="face fr">
-                        <div class="fxscr"><img data-img="f_open" alt=""></div>
-                      </div>
-                    </div>
-                    <div class="fo-r">
-                      <div class="face fr">
-                        <div class="fxscr"><img data-img="f_open" alt=""></div>
-                      </div>
-                      <div class="face bk cover2">
-                        <div class="fxscr"><img data-img="f_dash" alt=""></div><i class="cam"></i>
-                      </div>
-                    </div>
-                    <div class="crease"></div>
-                  </div>
-                </div>
-                <p class="fstate" data-state>Folded: cover screen</p>
-              </div>
-              <span class="fxchip c1">Bigger canvas</span><span class="fxchip c2">Cover glance</span><span
-                class="fxhint" aria-hidden="true">Scroll</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="pin" data-stage="tablet" aria-labelledby="h-tab">
-        <div class="pin-in">
-          <div class="giant" aria-hidden="true">TABLET</div>
-          <div class="pin-grid">
-            <div class="pin-copy">
-              <p class="kick">Otis on tablets</p>
-              <h3 id="h-tab">Your whole picture, side by side.</h3>
-              <p>On a tablet your advance card and credit score sit next to each other, with the menu along the bottom.
-                Scroll to lift the Limit, Score and Menu layers apart.</p>
-              <ul class="ticks2">
-                <li>Advance limit beside your credit score</li>
-                <li>Larger touch targets for Repay and Details</li>
-              </ul>
-            </div>
-            <div class="pin-vis" role="img"
-              aria-label="A tablet showing the Otis dashboard, with the Limit, Score and Menu layers lifting apart as you scroll">
-              <div class="mover">
-                <div class="tilt">
-                  <div class="tabdev">
-                    <div class="tab-scr"><img data-img="tablet" alt="">
-                      <div class="lay la" aria-hidden="true"
-                        style="left:3.63%;top:18.63%;width:52.50%;height:65.13%;--dx:-34px;--dy:-50px;--dz:120px"><img
-                          data-img="tablet" alt="" style="width:190.46%;left:-6.91%;top:-28.60%"><span
-                          class="tag">Limit</span></div>
-                      <div class="lay lb" aria-hidden="true"
-                        style="left:58.55%;top:18.63%;width:37.82%;height:65.13%;--dx:34px;--dy:-20px;--dz:80px"><img
-                          data-img="tablet" alt="" style="width:264.38%;left:-154.79%;top:-28.60%"><span
-                          class="tag">Score</span></div>
-                      <div class="lay lc" aria-hidden="true"
-                        style="left:0.00%;top:89.57%;width:100.00%;height:10.43%;--dx:0px;--dy:60px;--dz:150px"><img
-                          data-img="tablet" alt="" style="width:100.00%;left:0.00%;top:-858.39%"><span
-                          class="tag">Menu</span></div>
-                    </div><i class="cam"></i>
-                  </div>
-                </div>
-                <p class="fstate" data-state>Lying flat</p>
-              </div>
-              <span class="fxhint" aria-hidden="true">Scroll</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!--     <section class="sec devices" id="devices" aria-labelledby="h-dev">
-      <div class="wrap tabs" data-tabs>
-        <h2 id="h-dev">Otis on every screen</h2>
-        <p class="lead">Pick a device to see how your limit, scores, budget and goals are laid out in the Otis app.</p>
-        <p class="now" id="now"></p>
-        <div role="tablist" aria-label="Device types"><button role="tab" id="t-phone" aria-selected="true"
-            aria-controls="p-phone" tabindex="0" type="button">Phone</button><button role="tab" id="t-flip"
-            aria-selected="false" aria-controls="p-flip" tabindex="-1" type="button">Flip</button><button role="tab"
-            id="t-fold" aria-selected="false" aria-controls="p-fold" tabindex="-1" type="button">Fold</button><button
-            role="tab" id="t-dual" aria-selected="false" aria-controls="p-dual" tabindex="-1"
-            type="button">Dual-screen</button><button role="tab" id="t-tablet" aria-selected="false"
-            aria-controls="p-tablet" tabindex="-1" type="button">Tablet</button></div>
-        <div role="tabpanel" id="p-phone" aria-labelledby="t-phone" class="dev-panel">
-          <div>
-            <h3>Phone</h3>
-            <p>The full Otis app in one column: your advance limit and credit score on the dashboard, with a five-tab
-              menu for Dashboard, Insights, Budget, Goals and Offers.</p>
-            <ul class="ticks2">
-              <li>Details and Repay side by side on the advance card</li>
-              <li>Bottom menu always within reach</li>
-            </ul>
-          </div>
-          <div class="stagebox" role="img" aria-label="Phone layout preview">
-            <div class="scr d-phone"><img data-img="dash" alt="" loading="lazy"></div>
-          </div>
-        </div>
-        <div role="tabpanel" id="p-flip" aria-labelledby="t-flip" class="dev-panel" hidden>
-          <div>
-            <h3>Flip</h3>
-            <p>Otis fills the tall, narrow screen in a single column. Your limit, what is available and what is left to
-              repay sit at the top, and the menu stays under your thumb.</p>
-            <ul class="ticks2">
-              <li>Advance card and credit score stacked in one column</li>
-              <li>Budget and Goals one tap away in the bottom menu</li>
-            </ul>
-          </div>
-          <div class="stagebox" role="img" aria-label="Flip layout preview">
-            <div class="d-flip">
-              <div class="half"><img data-img="dash" alt="" loading="lazy"></div>
-              <div class="crease"></div>
-              <div class="half"><img data-img="budget" alt="" loading="lazy"></div>
-            </div>
-          </div>
-        </div>
-        <div role="tabpanel" id="p-fold" aria-labelledby="t-fold" class="dev-panel" hidden>
-          <div>
-            <h3>Fold</h3>
-            <p>Check your limit on the cover screen, then unfold for more room. The inner screen gives your dashboard
-              and Insights space to sit side by side.</p>
-            <ul class="ticks2">
-              <li>Cover screen: limit and Repay at a glance</li>
-              <li>Inner screen: Dashboard and Insights together</li>
-            </ul>
-          </div>
-          <div class="stagebox" role="img" aria-label="Fold layout preview">
-            <div class="d-fold"><img data-img="dash" alt="" loading="lazy">
-              <div class="crease"></div><img data-img="insights" alt="" loading="lazy">
-            </div>
-          </div>
-        </div>
-        <div role="tabpanel" id="p-dual" aria-labelledby="t-dual" class="dev-panel" hidden>
-          <div>
-            <h3>Dual-screen</h3>
-            <p>Keep your Dashboard on one screen and your Goals on the other. Text and buttons stay clear of the hinge,
-              so Repay and your goal progress are never split.</p>
-            <ul class="ticks2">
-              <li>Dashboard and Goals in view together</li>
-              <li>Works side by side or stacked</li>
-            </ul>
-          </div>
-          <div class="stagebox" role="img" aria-label="Dual-screen layout preview">
-            <div class="d-dual">
-              <div class="scr"><img data-img="dash" alt="" loading="lazy"></div>
-              <div class="gap"></div>
-              <div class="scr"><img data-img="goals" alt="" loading="lazy"></div>
-            </div>
-          </div>
-        </div>
-        <div role="tabpanel" id="p-tablet" aria-labelledby="t-tablet" class="dev-panel" hidden>
-          <div>
-            <h3>Tablet</h3>
-            <p>More room for the numbers that matter. Dashboard, Budget and Offers can sit side by side, with larger
-              touch targets for Repay, Details and the menu.</p>
-            <ul class="ticks2">
-              <li>Dashboard, Budget and Offers in one view</li>
-              <li>Portrait or landscape</li>
-            </ul>
-          </div>
-          <div class="stagebox" role="img" aria-label="Tablet layout preview">
-            <div class="d-tab"><img data-img="dash" alt="" loading="lazy"><img data-img="budget" alt=""
-                loading="lazy"><img data-img="offers" alt="" loading="lazy"></div>
-          </div>
-        </div>
-        <p class="note">Layout previews are illustrative, not photos of specific devices. Screens show sample data.</p>
-        <p class="compat" id="compat" hidden></p>
-      </div>
-    </section> -->
-
-    <section class="why" id="why" aria-labelledby="h-why">
-      <div class="why-in container-xl">
-        <div class="why-head">
-          <h2 id="h-why" class="mo-rv">Why Use Otis?</h2>
-          <p class="mo-rv" style="--d:.1s">Take control of your financial wellness with a system built to support your
-            lifestyle.</p>
-        </div>
-        <ul class="why-grid row g-4 list-unstyled">
-          <li class="col-12 col-sm-6 col-lg-4 mo-rv" style="--d:0.1s">
-            <article class="why-card">
-              <span class="why-no" aria-hidden="true">01</span>
-              <span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="9" />
-                  <path d="M12 7v5l3 2" />
-                </svg></span>
-              <h3>Access Anytime</h3>
-              <p>Access your eligible earned wages whenever you need them, with the flexibility to manage your money
-                around your schedule.</p>
-            </article>
-          </li>
-          <li class="col-12 col-sm-6 col-lg-4 mo-rv" style="--d:0.2s">
-            <article class="why-card">
-              <span class="why-no" aria-hidden="true">02</span>
-              <span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 3v18" />
-                  <path
-                    d="M16.5 7.5C15.8 6.4 14.2 5.8 12 5.8c-2.4 0-4 1-4 2.7 0 4 8.5 1.8 8.5 6 0 1.7-1.8 2.7-4.5 2.7-2.4 0-4.1-.7-4.8-2" />
-                  <path d="M4 4l16 16" />
-                </svg></span>
-              <h3>Skip Costly Payday Fees</h3>
-              <p>Access a portion of your earned wages when you need it, without high-cost alternatives.</p>
-            </article>
-          </li>
-          <li class="col-12 col-sm-6 col-lg-4 mo-rv" style="--d:0.3s">
-            <article class="why-card">
-              <span class="why-no" aria-hidden="true">03</span>
-              <span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="9" />
-                  <circle cx="12" cy="12" r="3.5" />
-                  <path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9" />
-                </svg></span>
-              <h3>Handle Emergencies</h3>
-              <p>Cover unexpected expenses, like car repairs, medical bills, or urgent home fixes, with greater
-                financial flexibility.</p>
-            </article>
-          </li>
-          <li class="col-12 col-sm-6 col-lg-6 mo-rv" style="--d:0.15s">
-            <article class="why-card">
-              <span class="why-no" aria-hidden="true">04</span>
-              <span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="5" width="18" height="14" rx="2.5" />
-                  <path d="M3 10h18" />
-                  <path d="M9 15.5l2 2 4-4" />
-                </svg></span>
-              <h3>No Credit Impact</h3>
-              <p>Requesting earned wage access through Otis does not require a hard credit inquiry. Otis does not report
-                EWA advance or repayment activity to credit bureaus.</p>
-            </article>
-          </li>
-          <li class="col-12 col-lg-6 mo-rv" style="--d:0.25s">
-            <article class="why-card">
-              <span class="why-no" aria-hidden="true">05</span>
-              <span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 3l7.5 3v5.5c0 4.6-3.1 8.3-7.5 9.5-4.4-1.2-7.5-4.9-7.5-9.5V6L12 3z" />
-                  <path d="M9 12l2.2 2.2L15.5 10" />
-                </svg></span>
-              <h3>Secure &amp; Transparent</h3>
-              <p>Your financial security matters. Otis uses bank-level encryption to protect your information and
-                provides a clear, transparent way to verify your income and access your eligible earned wages.</p>
-            </article>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec pricing light" id="pricing" aria-labelledby="h-pr">
-      <div class="container-xl">
-
-        <div class="pr-layout row align-items-center">
-          <div class="col-lg-5">
-            <div class="pr-grid mo-rv" id="pr-cards">
-              <div class="title-prs">
-                <h2 id="h-pr">Simple pricing</h2>
-                <p class="lead">One monthly membership. No interest on advances.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-7">
-            <div class="pr-mock" id="pr-mock" aria-hidden="true">
-              <div class="pm-bg"></div>
-              <div class="pm-ring"></div>
-              <div class="pm-glow"></div>
-              <div class="pm-l" style="--k:12;--sk:-16;left:1%;top:22%;width:35%;z-index:1">
-                <div class="pm-in" style="--r:-9deg;--d:.35s">
-                  <div class="pm-bob" style="--bd:-1.6s"><img data-img="budget" alt="" width="756" height="1636"></div>
-                </div>
-              </div>
-              <div class="pm-l" style="--k:12;--sk:-10;right:1%;top:20%;width:35%;z-index:1">
-                <div class="pm-in" style="--r:9deg;--d:.5s">
-                  <div class="pm-bob" style="--bd:-3.2s"><img data-img="offers" alt="" width="756" height="1636"></div>
-                </div>
-              </div>
-              <div class="pm-l" style="--k:24;--sk:-30;left:27%;top:5%;width:46%;z-index:3">
-                <div class="pm-in" style="--r:0deg;--d:.1s">
-                  <div class="pm-bob" style="--bd:0s"><img data-img="dash" alt="" width="756" height="1636"></div>
-                </div>
-              </div>
-              <div class="pm-l" style="--k:36;--sk:-44;left:-3%;top:5%;z-index:4">
-                <div class="pm-in" style="--d:.75s">
-                  <div class="pm-bob pm-chip c-price" style="--bd:-.8s"><span
-                      class="pm-ck">&#10003;</span><span><small>Membership</small><b><span id="pm-price">$19.99</span>
-                        <em id="pm-per">/ month</em></b></span></div>
-                </div>
-              </div>
-              <div class="pm-l" style="--k:34;--sk:-36;right:-3%;top:47%;z-index:4">
-                <div class="pm-in" style="--d:.9s">
-                  <!--  <div class="pm-bob pm-chip c-int" style="--bd:-2.4s"><span class="pm-ck">&#10003;</span><span><small>On
-                      every advance</small><b>No interest</b></span></div> -->
-                </div>
-              </div>
-              <!--    <div class="pm-l" style="--k:30;--sk:-24;left:4%;bottom:3%;width:58%;z-index:4">
-              <div class="pm-in" style="--d:1.05s">
-                <div class="pm-bob pm-cardimg" style="--bd:-4s"><img data-img="c_limit" alt="" width="780" height="169">
-                </div>
-              </div>
-            </div> -->
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec faq" id="faq" aria-labelledby="h-faq">
-      <div class="container-xl">
-        <div class="fq-head">
-          <h2 id="h-faq">Frequently Asked <span class="fq-hi">Questions</span></h2>
-          <p class="lead">Everything you need to know about Otis and Earned Wage Access.</p>
-        </div>
-        <!-- data-side: "left" puts the categories on the left, "right" puts them on the right -->
-        <div class="fq-layout row" id="fq-layout">
-          <div class="col-lg-auto fq-side">
-            <div class="fq-tabs nav nav-pills" id="fq-tabs" role="tablist" aria-label="FAQ categories"
-              aria-orientation="vertical">
-            </div>
-          </div>
-          <div class="col-lg fq-content">
-            <div class="tab-content" id="fq-panes"></div>
-            <div class="fq-support">
-              <span class="fq-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />
-                  <path d="M8.5 12h.01M12 12h.01M15.5 12h.01" />
-                </svg></span>
-              <div>
-                <h3>Get in touch</h3>
-                <p id="fq-support-desc"></p>
-                <ul class="plain" id="support"></ul>
-                <p id="hours" hidden></p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="finale" id="get" aria-labelledby="h-fi">
-      <div class="fi-stage">
-        <div class="bloom" aria-hidden="true"></div>
-        <div class="fi-slot">
-          <div class="p3d" id="phone-end"></div>
-          <div class="grab" tabindex="0" role="img"
-            aria-label="3D Otis phone. Drag, or use the arrow keys, to turn it."></div>
-        </div>
-        <div class="fi-copy">
-          <h2 id="h-fi">Let Otis have you covered.</h2>
-          <p class="fi-sub">Download Otis to see your limit, plan your month and find offers.</p>
-          <div class="stores">
-            <a class="store" id="cta" data-store="ios" href="#get"><svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 4v10m0 0l-4-4m4 4l4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2"
-                  stroke-linecap="round" stroke-linejoin="round" />
-              </svg><span><small>Download on the</small><b>App Store</b></span></a>
-            <a class="store" data-store="android" href="#get"><svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 4v10m0 0l-4-4m4 4l4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2"
-                  stroke-linecap="round" stroke-linejoin="round" />
-              </svg><span><small>Get it on</small><b>Google Play</b></span></a>
-          </div>
-          <p class="status" role="status"></p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="ft">
-    <div class="ft-in">
-      <div class="ft-top">
-        <img data-img="logo" alt="Otis, has you covered." width="520" height="348">
-        <div class="ft-top-r">
-          <p>Get earned wage access and financial wellness tools to help plan your month, save toward goals and find
-            offers.</p>
-          <ul class="ft-social" id="ft-social" aria-label="Follow Otis">
-            <li data-soc="Instagram"><span class="soc pending" aria-label="Instagram" role="img"><svg
-                  viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="3" width="18" height="18" rx="5" />
-                  <circle cx="12" cy="12" r="4" />
-                  <circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none" />
-                </svg></span></li>
-            <li data-soc="Facebook"><span class="soc pending" aria-label="Facebook" role="img"><svg viewBox="0 0 24 24"
-                  width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                  stroke-linejoin="round" aria-hidden="true">
-                  <path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8z" />
-                </svg></span></li>
-            <li data-soc="X"><span class="soc pending" aria-label="X" role="img"><svg viewBox="0 0 24 24" width="20"
-                  height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                  stroke-linejoin="round" aria-hidden="true">
-                  <path d="M4 4l16 16M20 4L4 20" />
-                </svg></span></li>
-            <li data-soc="YouTube"><span class="soc pending" aria-label="YouTube" role="img"><svg viewBox="0 0 24 24"
-                  width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                  stroke-linejoin="round" aria-hidden="true">
-                  <rect x="2.5" y="5.5" width="19" height="13" rx="4" />
-                  <path d="M10 9.5v5l4.5-2.5z" fill="currentColor" />
-                </svg></span></li>
-          </ul>
-        </div>
-      </div>
-      <div class="ft-cols ft-cols3">
-        <div>
-          <h2>Contact Us</h2>
-          <ul class="ft-contact">
-            <li><a href="mailto:app@otis.com"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"
-                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <rect x="3" y="5" width="18" height="14" rx="2" />
-                  <path d="M3 7l9 6 9-6" />
-                </svg>app@otis.com</a></li>
-            <li><a href="tel:+18185382041"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"
-                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path
-                    d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
-                </svg>+1 (818) 538-2041</a></li>
-            <li>
-              <address class="ft-addr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-                  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ft-pin">
-                  <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" />
-                  <circle cx="12" cy="9.5" r="2.5" />
-                </svg><span>26610 Agoura Road, Suite 209,<br>Calabasas, CA 91302, United States</span></address>
-            </li>
-          </ul>
-        </div>
-        <div>
-          <h2>Company</h2>
-          <ul id="ft-company"></ul>
-        </div>
-        <div>
-          <h2>Legal &amp; Compliance</h2>
-          <ul id="ft-legal"></ul>
-        </div>
-      </div>
-      <div class="ft-disclosure">
-        <p>Otis financial insights, budgeting tools and financial health indicators are provided for informational
-          purposes only and do not constitute financial, investment, tax or legal advice. Information is based on
-          available account data and may not reflect all of your financial activity.</p>
-        <p>Offers and marketplace services may be provided by independent third-party providers and are subject to their
-          respective terms, eligibility requirements and fees.</p>
-        <p>Earned wage advances are subject to eligibility, available advance limits, income verification, applicable
-          terms and geographic availability. Approval and funding are not guaranteed. Any fees, transfer options and
-          repayment terms will be disclosed before you confirm an advance.</p>
-        <p>Certain features, products and services may be provided by independent third-party providers. Otis is a
-          financial technology platform, not a bank.</p>
-      </div>
-      <div class="ft-bar">
-        <p>&#169; 2026 otis LLC. All rights reserved.</p>
-        <div class="ft-bar-links" id="ft-bar-links"></div>
+<!-- ============ FACTS CARD (overlaps hero) 
+<section class="facts-wrap" aria-label="Otis at a glance">
+  <div class="container">
+    <div class="facts reveal">
+      <div class="row row-cols-2 row-cols-lg-4 g-4">
+        <div class="col fact"><div class="fact-n">$200</div><p>Top advance limit, built step by step from $50</p></div>
+        <div class="col fact"><div class="fact-n">$0</div><p>Interest charged on advances</p></div>
+        <div class="col fact"><div class="fact-n">0</div><p>Hard credit inquiries to request an advance</p></div>
+        <div class="col fact"><div class="fact-n">9+</div><p>Member offers available in the app</p></div>
       </div>
     </div>
-  </footer>
+  </div>
+</section>============ -->
 
-  <!-- Fixed back-to-top button -->
-  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
-    <img src="assets/vector.png" class="back-top-img" alt="">
-  </a>
+<!-- ============ WHAT IS EWA (light) ============ -->
+<section class="sec sec-light" id="about" aria-labelledby="h-ewa">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <p class="eyebrow">The gap</p>
+        <h2 class="h-lg mb-4" id="h-ewa">What is Earned Wage Access?</h2>
+        <p class="lead mb-4">Earned Wage Access (EWA) lets you draw a portion of the money you have already earned in your current pay period. It closes the gap between the work you have done and the day you get paid.</p>
+        <h3 class="h5 mb-2">Access your earned wages before payday</h3>
+        <p class="mb-4">Otis helps eligible members reach a portion of their earned but unpaid wages. By reviewing your income and financial information, Otis works out how much may be available to you before your next payday.</p>
+        <ul class="list-unstyled d-grid gap-2 mb-0">
+          <li class="d-flex gap-2 align-items-start"><i class="bi bi-check2-circle text-primary fs-5"></i><span>No employer payroll integration required</span></li>
+          <li class="d-flex gap-2 align-items-start"><i class="bi bi-check2-circle text-primary fs-5"></i><span>Repay on your scheduled date, or early in the app</span></li>
+        </ul>
+      </div>
+      <div class="col-lg-6 reveal" style="--d:.1s">
+        <div class="card-soft p-4 p-md-5" role="img" aria-label="A 14-day pay period: nine days earned, four still to come, then payday. A portion of earned pay is available before payday.">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+            <h3 class="h5 mb-0">Current pay period</h3>
+            <span class="badge rounded-pill text-bg-light border fw-medium">Sample illustration</span>
+          </div>
+          <div class="pay-days">
+            <i class="e" style="--n:0"></i><i class="e" style="--n:1"></i><i class="e" style="--n:2"></i><i class="e" style="--n:3"></i><i class="e" style="--n:4"></i><i class="e" style="--n:5"></i><i class="e" style="--n:6"></i><i class="e" style="--n:7"></i><i class="e" style="--n:8"></i><i></i><i></i><i></i><i></i><i class="pay"></i>
+          </div>
+          <div class="pay-scale mt-2"><span style="left:0">Day 1</span><span class="today">Today</span><span style="right:0">Payday</span></div>
+          <p class="fw-medium text-dark-emphasis mt-3 mb-3" style="color:var(--navy)">A portion of what you have already earned can be available before payday.</p>
+          <img class="rounded-4 w-100 mb-3" src="assets/card-limit.webp" width="780" height="169" alt="Qualified limit $200.00, available $0.00, to repay $75.00" loading="lazy">
+          <div class="key"><span><i style="background:var(--navy)"></i>Earned so far</span><span><i style="background:#DBE4EE"></i>Still to come</span><span><i style="background:var(--orange)"></i>Payday</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 
-  <!-- plugins (third-party libraries, do not edit) -->
-  <script src="plugins/bootstrap.bundle.min.js"></script>
-  <script src="plugins/three.min.js"></script>
-  <script src="plugins/lenis.min.js"></script>
-  <script src="plugins/qrcode.js"></script>
+<!-- ============ HOW IT WORKS (mist) ============ -->
+<section class="sec sec-mist" id="how" aria-labelledby="h-how">
+  <div class="container">
+    <div class="sec-head center mb-5 reveal">
+      <p class="eyebrow">The unlock</p>
+      <h2 class="h-lg mb-3" id="h-how">How your advance works</h2>
+      <p class="lead mb-0">Your subscription sets your advance limit. Start with a small advance, repay in full, and each repayment unlocks the next step, up to your full limit.</p>
+    </div>
+    <ol class="row row-cols-1 row-cols-lg-3 g-4 list-unstyled mb-0">
+      <li class="col reveal">
+        <div class="card-soft lift h-100 p-3">
+          <div class="step-visual mb-4">
+            <div class="adv-m" aria-hidden="true">
+              <div class="top"><div class="ring"><div><small>Current limit</small><b>$200</b></div></div><div><h4>Your current limit</h4><p>Available with an active subscription</p></div></div>
+              <div class="adv-path"><div class="adv-nd now"><span><i class="bi bi-lightning-charge-fill"></i></span>$25</div><div class="adv-nd next"><span><i class="bi bi-lock"></i></span>$50</div><div class="adv-nd"><span><i class="bi bi-lock"></i></span>$75</div><div class="adv-nd"><span><i class="bi bi-lock"></i></span>$100</div><div class="adv-nd"><span><i class="bi bi-lock"></i></span>$150</div><div class="adv-nd"><span><i class="bi bi-lock"></i></span>$200</div></div>
+              <div class="msg">Subscribe to Otis to access your limit.</div>
+            </div>
+          </div>
+          <div class="px-2 pb-2">
+            <h3 class="h5 d-flex align-items-center gap-3 mb-3"><span class="step-num" aria-hidden="true">1</span>Subscribe and get your limit</h3>
+            <p class="mb-0">Your advance limit comes with your active subscription. You begin at the first step, and the whole path up to your full limit is shown in the app.</p>
+          </div>
+        </div>
+      </li>
+      <li class="col reveal" style="--d:.1s">
+        <div class="card-soft lift h-100 p-3">
+          <div class="step-visual mb-4">
+            <div class="adv-m" aria-hidden="true">
+              <div class="adv-fund on"><i class="bi bi-lightning-charge"></i><div><b>Instant Funding</b><span>$2.00 fee · within minutes</span></div><em class="dot"></em></div>
+              <div class="adv-fund"><i class="bi bi-clock" style="color:var(--navy)"></i><div><b>Standard ACH Transfer</b><span>No fee · 2–3 business days</span></div><em class="dot"></em></div>
+              <div class="adv-cta">Continue with $25.00</div>
+            </div>
+          </div>
+          <div class="px-2 pb-2">
+            <h3 class="h5 d-flex align-items-center gap-3 mb-3"><span class="step-num" aria-hidden="true">2</span>Take your first advance</h3>
+            <p class="mb-0">Pick instant or standard funding and confirm the amount available at your current step. Your first advance is the smallest one.</p>
+          </div>
+        </div>
+      </li>
+      <li class="col reveal" style="--d:.2s">
+        <div class="card-soft lift h-100 p-3">
+          <div class="step-visual mb-4">
+            <div class="adv-m" aria-hidden="true">
+              <div class="msg">Repay in full to unlock $75.</div>
+              <div class="adv-path"><div class="adv-nd done"><span><i class="bi bi-check-lg"></i></span>$25</div><div class="adv-nd now"><span><i class="bi bi-clock"></i></span>$50</div><div class="adv-nd next"><span><i class="bi bi-lock"></i></span>$75</div><div class="adv-nd"><span><i class="bi bi-lock"></i></span>$100</div><div class="adv-nd"><span><i class="bi bi-lock"></i></span>$150</div><div class="adv-nd"><span><i class="bi bi-lock"></i></span>$200</div></div>
+              <div class="adv-stats"><div>Total Taken<b>$50.00</b></div><div>Outstanding<b class="warn">$50.00</b></div><div>Available<b>$0.00</b></div></div>
+            </div>
+          </div>
+          <div class="px-2 pb-2">
+            <h3 class="h5 d-flex align-items-center gap-3 mb-3"><span class="step-num" aria-hidden="true">3</span>Repay and unlock the next step</h3>
+            <p class="mb-0">Repay in full on your date or earlier. The next limit opens, and you keep climbing until you reach your full limit.</p>
+          </div>
+        </div>
+      </li>
+    </ol>
 
-  <!-- your site code: config first, then the rest -->
-  <script src="js/config.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/stages.js"></script>
-  <script src="js/pricing-faq.js"></script>
-  <script src="js/scrollspy.js"></script>
-  <script src="js/site-extras.js"></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      const backToTopBtn = document.getElementById('backToTop');
-      if (!backToTopBtn) return;
+    <div class="adv-ladder reveal">
+      <div class="row g-4 g-xl-5 align-items-center">
+        <div class="col-lg-5">
+          <p class="eyebrow">Your limit path</p>
+          <h3 class="h-md mb-3">Start small. Grow with every repayment.</h3>
+          <p class="mb-0">Watch how a limit builds, from the first advance to your top limit. The same path appears in your app.</p>
+          <ul class="adv-points">
+            <li><i class="bi bi-1-circle"></i><span>Take your first advance at the starting limit.</span></li>
+            <li><i class="bi bi-arrow-repeat"></i><span>Repay in full and the next limit unlocks.</span></li>
+            <li><i class="bi bi-graph-up-arrow"></i><span>At your full limit, keep repaying: limits can increase in future based on your repayments.</span></li>
+          </ul>
+        </div>
+        <div class="col-lg-7">
+          <div class="adv-live" id="advLive" data-steps="25,50,75,100,150,200" aria-live="polite">
+            <div class="adv-m">
+              <div class="top"><div class="ring" id="advRing"><div><small>Current limit</small><b id="advLimit">$25</b></div></div><div><h4>Your current limit</h4><p id="advAvail">Available now: $25.00</p><span class="adv-pill" id="advPill">Ready to use</span></div></div>
+              <div class="adv-path" id="advPath"></div>
+              <div class="msg" id="advMsg"></div>
+              <div class="adv-bars" id="advBars" aria-hidden="true"></div>
+              <div class="adv-stats"><div>Total Taken<b id="advTaken">$0.00</b></div><div>Outstanding<b id="advOut">$0.00</b></div><div>Available<b id="advAv">$25.00</b></div></div>
+              <button type="button" class="btn btn-primary w-100" id="advBtn">Get $25</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-      const updateBackToTop = function () {
-        backToTopBtn.classList.toggle('active', window.scrollY > 300);
-      };
-      window.addEventListener('scroll', updateBackToTop, { passive: true });
-      updateBackToTop();
+<!-- ============ FEATURES: PRODUCT TOUR (dark, Bootstrap pills) ============ -->
+<section class="sec sec-dark has-glow tour-sec" id="features" data-bs-theme="dark" aria-labelledby="h-feat">
+  <div class="container">
+    <div class="sec-head mb-5 reveal">
+      <p class="eyebrow">The plan</p>
+      <h2 class="h-lg text-white mb-3" id="h-feat">Cash, plans and cover in one app</h2>
+      <p class="lead mb-0">Advances, budgeting, goals, insights and offers sit side by side, so you can see the whole month before you spend. Just keep scrolling and each part comes into view.</p>
+    </div>
+  </div>
+  <div class="tour-track" id="tourTrack" style="--steps:5">
+    <div class="tour-sticky">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-5 order-2 order-lg-1">
+            <div class="nav flex-row flex-lg-column justify-content-center justify-content-lg-start nav-pills tour-nav gap-2" id="tourTabs" role="tablist" aria-orientation="vertical" aria-label="Otis features">
+          <button class="nav-link active" id="tour-0-tab" type="button" role="tab" aria-controls="tour-0" aria-selected="true"><span class="tour-ico"><i class="bi bi-cash-coin"></i></span><span class="tour-txt"><b>Earned wage access</b><span class="desc">Get a cash advance before payday. Repay in full to unlock the next limit, up to $200.</span></span></button>
+          <button class="nav-link" id="tour-1-tab" type="button" role="tab" aria-controls="tour-1" aria-selected="false" tabindex="-1"><span class="tour-ico"><i class="bi bi-graph-up-arrow"></i></span><span class="tour-txt"><b>Insights</b><span class="desc">A financial health score out of 100, built from cash flow, spending, balance, income and savings.</span></span></button>
+          <button class="nav-link" id="tour-2-tab" type="button" role="tab" aria-controls="tour-2" aria-selected="false" tabindex="-1"><span class="tour-ico"><i class="bi bi-bullseye"></i></span><span class="tour-txt"><b>Goals</b><span class="desc">Set a target, track progress by goal or by account, and watch the due date.</span></span></button>
+          <button class="nav-link" id="tour-3-tab" type="button" role="tab" aria-controls="tour-3" aria-selected="false" tabindex="-1"><span class="tour-ico"><i class="bi bi-pie-chart"></i></span><span class="tour-txt"><b>Budget</b><span class="desc">Plan your month, group spending into Bills, Wants and Needs, and add transactions as you spend.</span></span></button>
+          <button class="nav-link" id="tour-4-tab" type="button" role="tab" aria-controls="tour-4" aria-selected="false" tabindex="-1"><span class="tour-ico"><i class="bi bi-gift"></i></span><span class="tour-txt"><b>Offers</b><span class="desc">Browse offers by category, including health perks like Virtual Telehealth, or switch to Handpicked.</span></span></button>
+            </div>
+            <div class="tour-cap d-lg-none" aria-hidden="true"><b id="tourCapT">Earned wage access</b><p id="tourCapD">Get a cash advance before payday. Repay in full to unlock the next limit, up to $200.</p><div class="tour-bar"><i></i></div></div>
+            <p class="tour-hint d-none d-lg-flex"><i class="bi bi-arrow-down-circle"></i>Keep scrolling to explore</p>
+          </div>
+          <div class="col-lg-7 order-1 order-lg-2">
+            <div class="tour-screens" id="tourPanes">
+            <div class="tour-stage is-on" id="tour-0" role="tabpanel" aria-labelledby="tour-0-tab"><span class="ring" aria-hidden="true"></span><div class="phone"><img class="phone-img" src="assets/phone-dashboard.webp" width="756" height="1636" alt="Otis dashboard: cash advance card with a qualified limit of $200, and a credit score gauge"></div><div class="float-card d-none d-sm-block"><img src="assets/card-actions.webp" width="780" height="120" alt="" loading="lazy"></div></div>
+            <div class="tour-stage" id="tour-1" role="tabpanel" aria-labelledby="tour-1-tab"><span class="ring" aria-hidden="true"></span><div class="phone"><img class="phone-img" src="assets/phone-insights.webp" width="756" height="1636" alt="Otis Insights screen: financial health score of 74 out of 100" loading="lazy"></div><div class="float-card d-none d-sm-block"><img src="assets/card-score-bars.webp" width="780" height="399" alt="" loading="lazy"></div></div>
+            <div class="tour-stage" id="tour-2" role="tabpanel" aria-labelledby="tour-2-tab"><span class="ring" aria-hidden="true"></span><div class="phone gm-phone" role="img" aria-label="Otis Goals screen: a total progress ring at 36 percent and four savings goals with progress bars"><div class="gm-shell"><div class="gm gm-p" aria-hidden="true"><div class="gm-status"><span>9:41</span><i class="gm-isl"></i><span><i class="bi bi-reception-4"></i><i class="bi bi-wifi"></i><i class="bi bi-battery-full"></i></span></div><div class="gm-top"><span class="gm-back"><i class="bi bi-chevron-left"></i></span><b>Goals</b><span class="gm-add"><i class="bi bi-plus-lg"></i></span></div><div class="gm-hero"><div class="gm-hrow"><div class="gm-ring" style="--p:36"><span class="gm-pct"></span></div><div class="gm-ht"><small>Total progress</small><b>$2,365</b><span>saved of $5,600</span></div></div><div class="gm-stats"><div><b>4</b><small>Active</small></div><div><b>1</b><small>Completed</small></div><div><b>$3,235</b><small>Remaining</small></div></div></div><div class="gm-seg"><span class="on"><i class="bi bi-bullseye"></i>By Goal</span><span><i class="bi bi-briefcase"></i>By Account</span></div><div class="gm-list"><div class="gm-card" style="--i:0"><div class="gm-ch"><span class="gm-gi"><i class="bi bi-piggy-bank"></i></span><span class="gm-gt"><b>Emergency</b><small>Primary Savings</small></span><span class="gm-chip">Active</span></div><div class="gm-bar" style="--w:35"><i></i></div><div class="gm-cf"><span><b>$1,225</b> of $3,500</span><span>Due Dec 2026</span></div></div><div class="gm-card" style="--i:1"><div class="gm-ch"><span class="gm-gi"><i class="bi bi-airplane"></i></span><span class="gm-gt"><b>Summer trip</b><small>Travel fund</small></span><span class="gm-chip">Active</span></div><div class="gm-bar" style="--w:40"><i></i></div><div class="gm-cf"><span><b>$480</b> of $1,200</span><span>Due Jun 2027</span></div></div><div class="gm-card" style="--i:2"><div class="gm-ch"><span class="gm-gi"><i class="bi bi-laptop"></i></span><span class="gm-gt"><b>New laptop</b><small>Wants</small></span><span class="gm-chip">Active</span></div><div class="gm-bar" style="--w:33"><i></i></div><div class="gm-cf"><span><b>$300</b> of $900</span><span>Due Mar 2027</span></div></div><div class="gm-card" style="--i:3"><div class="gm-ch"><span class="gm-gi"><i class="bi bi-house-heart"></i></span><span class="gm-gt"><b>Move-in fund</b><small>Home</small></span><span class="gm-chip">Active</span></div><div class="gm-bar" style="--w:12"><i></i></div><div class="gm-cf"><span><b>$360</b> of $3,000</span><span>Due Sep 2027</span></div></div></div><div class="gm-nav"><span><i class="bi bi-house-door"></i>Dashboard</span><span><i class="bi bi-bar-chart"></i>Insights</span><span><i class="bi bi-pie-chart"></i>Budget</span><span class="on"><i class="bi bi-bullseye"></i>Goals</span><span><i class="bi bi-gift"></i>Offers</span></div></div></div></div><div class="tour-chip d-none d-sm-flex"><i class="bi bi-graph-up-arrow"></i><span><b>36% to your goals</b><small>$2,365 saved so far</small></span></div></div>
+            <div class="tour-stage" id="tour-3" role="tabpanel" aria-labelledby="tour-3-tab"><span class="ring" aria-hidden="true"></span><div class="phone"><img class="phone-img" src="assets/phone-budget.webp" width="756" height="1636" alt="Otis Budget screen: monthly summary and Bills, Wants and Needs categories" loading="lazy"></div><div class="float-card d-none d-sm-block"><img src="assets/card-budget.webp" width="780" height="626" alt="" loading="lazy"></div></div>
+            <div class="tour-stage" id="tour-4" role="tabpanel" aria-labelledby="tour-4-tab"><span class="ring" aria-hidden="true"></span><div class="phone"><img class="phone-img" src="assets/phone-offers.webp" width="756" height="1636" alt="Otis Offers screen: All Offers and Handpicked tabs, with a Virtual Telehealth offer" loading="lazy"></div><div class="float-card left d-none d-sm-block"><img src="assets/card-offers.webp" width="780" height="584" alt="" loading="lazy"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-      backToTopBtn.addEventListener('click', function (event) {
-        event.preventDefault();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-    });
-  </script>
+<!-- ============ SCORES (light) ============ -->
+<section class="sec sec-light" id="score" aria-labelledby="h-score">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 order-lg-2 reveal">
+        <p class="eyebrow">The picture</p>
+        <h2 class="h-lg mb-3" id="h-score">Know where you stand</h2>
+        <p class="lead mb-4">Two scores sit inside the app, so you can see the full picture before you spend.</p>
+        <ul class="facts-list list-unstyled mb-3">
+          <li><b>Credit score</b>A gauge from 300 to 850, with a countdown to the next refresh.</li>
+          <li><b>Financial health</b>A score out of 100 from cash flow, spending, balance, income and savings.</li>
+          <li><b>Money in and out</b>See money in, money out and net flow for the period.</li>
+        </ul>
+        <p class="note-small mb-0">Scores shown are sample data from the app.</p>
+      </div>
+      <div class="col-lg-6 order-lg-1 reveal" style="--d:.1s">
+        <div class="panel-tint">
+          <div class="score-grid">
+            <img src="assets/card-credit-gauge.webp" width="780" height="619" alt="Credit score gauge from 300 to 850 showing 700, Your Score is Good, with a next refresh timer" loading="lazy">
+            <img class="offset" src="assets/card-score-bars.webp" width="780" height="399" alt="Financial health sub-scores: cash flow 68, spending 81, balance 72, income 78, savings 55" loading="lazy">
+            <img class="wide" src="assets/card-health.webp" width="780" height="474" alt="Good Financial Health: 74 out of 100, with money in, money out and net flow" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLAN: BUDGET AND GOALS (mist) ============ -->
+<section class="sec sec-dark has-glow" id="plan" data-bs-theme="dark" aria-labelledby="h-plan">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <p class="eyebrow">The plan</p>
+        <h2 class="h-lg text-white mb-3" id="h-plan">Covered. Now give the month a plan.</h2>
+        <p class="lead mb-4">Set a monthly budget, group spending into Bills, Wants and Needs, and see what is left to spend as you add transactions.</p>
+        <div class="row g-3">
+          <div class="col-sm-6"><div class="card-soft h-100 p-4"><span class="ico-box mb-3"><i class="bi bi-pie-chart"></i></span><h3 class="h6 mb-2">Your month, planned</h3><p class="small mb-0">Planned budget, actual spending and what is left to spend, with categories right below.</p></div></div>
+          <div class="col-sm-6"><div class="card-soft h-100 p-4"><span class="ico-box mb-3"><i class="bi bi-bullseye"></i></span><h3 class="h6 mb-2">Goals at a glance</h3><p class="small mb-0">Total progress, active goals, completed goals and total saved, all in one card.</p></div></div>
+        </div>
+        <p class="note-small mt-3 mb-0">Amounts shown are sample data.</p>
+      </div>
+      <div class="col-lg-6 reveal" style="--d:.1s">
+        <div class="pl-stage">
+          <span class="pl-grid" aria-hidden="true"></span>
+          <span class="pl-orb" aria-hidden="true"></span>
+          <div class="pl-ph pl-budget"><img class="phone-img" src="assets/phone-budget.webp" width="756" height="1636" alt="Otis Budget screen: monthly summary and Bills, Wants and Needs categories" loading="lazy"></div>
+          <div class="pl-ph pl-goals"><div class="phone gm-phone" role="img" aria-label="Otis Goals screen: total progress ring at 36 percent and savings goals with progress bars"><div class="gm-shell"><div class="gm gm-p" aria-hidden="true"><div class="gm-status"><span>9:41</span><i class="gm-isl"></i><span><i class="bi bi-reception-4"></i><i class="bi bi-wifi"></i><i class="bi bi-battery-full"></i></span></div><div class="gm-top"><span class="gm-back"><i class="bi bi-chevron-left"></i></span><b>Goals</b><span class="gm-add"><i class="bi bi-plus-lg"></i></span></div><div class="gm-hero"><div class="gm-hrow"><div class="gm-ring" style="--p:36"><span class="gm-pct"></span></div><div class="gm-ht"><small>Total progress</small><b>$2,365</b><span>saved of $5,600</span></div></div><div class="gm-stats"><div><b>4</b><small>Active</small></div><div><b>1</b><small>Completed</small></div><div><b>$3,235</b><small>Remaining</small></div></div></div><div class="gm-seg"><span class="on"><i class="bi bi-bullseye"></i>By Goal</span><span><i class="bi bi-briefcase"></i>By Account</span></div><div class="gm-list"><div class="gm-card" style="--i:0"><div class="gm-ch"><span class="gm-gi"><i class="bi bi-piggy-bank"></i></span><span class="gm-gt"><b>Emergency</b><small>Primary Savings</small></span><span class="gm-chip">Active</span></div><div class="gm-bar" style="--w:35"><i></i></div><div class="gm-cf"><span><b>$1,225</b> of $3,500</span><span>Due Dec 2026</span></div></div><div class="gm-card" style="--i:1"><div class="gm-ch"><span class="gm-gi"><i class="bi bi-airplane"></i></span><span class="gm-gt"><b>Summer trip</b><small>Travel fund</small></span><span class="gm-chip">Active</span></div><div class="gm-bar" style="--w:40"><i></i></div><div class="gm-cf"><span><b>$480</b> of $1,200</span><span>Due Jun 2027</span></div></div><div class="gm-card" style="--i:2"><div class="gm-ch"><span class="gm-gi"><i class="bi bi-laptop"></i></span><span class="gm-gt"><b>New laptop</b><small>Wants</small></span><span class="gm-chip">Active</span></div><div class="gm-bar" style="--w:33"><i></i></div><div class="gm-cf"><span><b>$300</b> of $900</span><span>Due Mar 2027</span></div></div><div class="gm-card" style="--i:3"><div class="gm-ch"><span class="gm-gi"><i class="bi bi-house-heart"></i></span><span class="gm-gt"><b>Move-in fund</b><small>Home</small></span><span class="gm-chip">Active</span></div><div class="gm-bar" style="--w:12"><i></i></div><div class="gm-cf"><span><b>$360</b> of $3,000</span><span>Due Sep 2027</span></div></div></div><div class="gm-nav"><span><i class="bi bi-house-door"></i>Dashboard</span><span><i class="bi bi-bar-chart"></i>Insights</span><span><i class="bi bi-pie-chart"></i>Budget</span><span class="on"><i class="bi bi-bullseye"></i>Goals</span><span><i class="bi bi-gift"></i>Offers</span></div></div></div></div></div>
+          <div class="pl-chip p1"><i class="bi bi-pie-chart-fill"></i><span><small>Budget</small><b>Bills, Wants, Needs</b></span></div>
+          <div class="pl-chip p2"><i class="bi bi-bullseye"></i><span><small>Goals</small><b>36% there</b></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PERKS / MARKETPLACE (light) ============ -->
+<section class="sec sec-light" id="perks" aria-labelledby="h-perks">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 reveal">
+        <div class="fan" style="aspect-ratio:520/580">
+          <div class="glow" aria-hidden="true"></div>
+          <img class="phone-img" style="position:absolute;left:20%;top:0;width:52%;z-index:1" src="assets/phone-offers.webp" width="756" height="1636" alt="Otis Offers screen with All Offers and Handpicked tabs" loading="lazy">
+          <div class="float-card" style="width:62%;left:auto;right:-2%;top:56%;background:rgba(255,255,255,.7);border-color:#fff"><img src="assets/card-offers.webp" width="780" height="584" alt="Virtual Telehealth offer: 24/7 access to board-certified physicians, with Prescription Drug, Lyric Virtual Urgent Care and Vitamins and Nutritional Supplements tags" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal" style="--d:.1s">
+        <p class="eyebrow">The perks</p>
+        <h2 class="h-lg mb-3" id="h-perks">Everything you need, all in one place</h2>
+        <p class="lead mb-4">A member marketplace puts everyday savings next to your money tools, with more than nine offers in the app.</p>
+        <div class="row row-cols-1 row-cols-md-2 g-3">
+          <div class="col"><article class="card-soft lift offer-card"><img src="assets/avatar-1.webp" width="240" height="240" alt="" class="mb-3"><h3 class="h6 mb-2">Health and telehealth</h3><p class="small mb-0">24/7 virtual doctor visits, behavioral health and prescription discounts.</p></article></div>
+          <div class="col"><article class="card-soft lift offer-card"><img src="assets/avatar-3.png" width="240" height="240" alt="" class="mb-3"><h3 class="h6 mb-2">Auto and roadside</h3><p class="small mb-0">Emergency assistance, mechanic hotlines and major rental car discounts.</p></article></div>
+          <div class="col"><article class="card-soft lift offer-card"><img src="assets/avatar-4.png" width="240" height="240" alt="" class="mb-3"><h3 class="h6 mb-2">Savings and shopping</h3><p class="small mb-0">Cash back on everyday purchases, entertainment and travel bookings.</p></article></div>
+          <div class="col"><article class="card-soft lift offer-card"><img src="assets/avatar-5.png" width="240" height="240" alt="" class="mb-3"><h3 class="h6 mb-2">Legal and finance</h3><p class="small mb-0">Tax hotlines, financial coaching and legal referral services.</p></article></div>
+        </div>
+        <p class="note-small mt-4 mb-0" id="marketplace-disclosure">Marketplace products and services may be provided by independent third-party providers and are subject to their respective terms, eligibility requirements and fees. Otis may receive compensation in connection with certain marketplace offerings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ WHY OTIS (light) ============ -->
+<section class="sec sec-dark has-glow" id="why" data-bs-theme="dark" aria-labelledby="h-why">
+  <div class="container">
+    <div class="sec-head center mb-5 reveal">
+      <p class="eyebrow">The promise</p>
+      <h2 class="h-lg text-white mb-3" id="h-why">Why use Otis?</h2>
+      <p class="lead mb-0">Take control of your financial wellness with a system built around your lifestyle.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal"><article class="card-soft lift h-100 p-4 p-xl-5"><span class="ico-box mb-4"><i class="bi bi-clock-history"></i></span><h3 class="h5 mb-3">Access anytime</h3><p class="mb-0">Reach your eligible earned wages whenever you need them, and manage your money around your own schedule.</p></article></div>
+      <div class="col-md-6 col-lg-4 reveal" style="--d:.1s"><article class="card-soft lift h-100 p-4 p-xl-5"><span class="ico-box mb-4"><i class="bi bi-tag"></i></span><h3 class="h5 mb-3">Skip costly payday fees</h3><p class="mb-0">Access a portion of your earned wages when you need it, without turning to high-cost alternatives.</p></article></div>
+      <div class="col-md-6 col-lg-4 reveal" style="--d:.2s"><article class="card-soft lift h-100 p-4 p-xl-5"><span class="ico-box mb-4"><i class="bi bi-life-preserver"></i></span><h3 class="h5 mb-3">Handle emergencies</h3><p class="mb-0">Cover unexpected costs like car repairs, medical bills or urgent home fixes with more flexibility.</p></article></div>
+      <div class="col-md-6 reveal"><article class="card-soft lift h-100 p-4 p-xl-5"><span class="ico-box mb-4"><i class="bi bi-credit-card-2-front"></i></span><h3 class="h5 mb-3">No credit impact</h3><p class="mb-0">Requesting earned wage access through Otis does not require a hard credit inquiry. Otis does not report advance or repayment activity to credit bureaus.</p></article></div>
+      <div class="col-md-6 reveal" style="--d:.1s"><article class="card-soft lift h-100 p-4 p-xl-5"><span class="ico-box mb-4"><i class="bi bi-shield-check"></i></span><h3 class="h5 mb-3">Secure and transparent</h3><p class="mb-0">Otis uses bank-level encryption to protect your information, and gives you a clear way to verify your income and reach your eligible earned wages.</p></article></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ (light, Bootstrap pills + accordion) ============ -->
+<section class="sec sec-light" id="faq" aria-labelledby="h-faq">
+  <div class="container">
+    <div class="sec-head center mb-5 reveal">
+      <p class="eyebrow">Questions</p>
+      <h2 class="h-lg mb-3" id="h-faq">Frequently asked questions</h2>
+      <p class="lead mb-0">Everything you need to know about Otis and Earned Wage Access.</p>
+    </div>
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-4 col-xl-3 reveal faq-col">
+        <div class="faq-side">
+        <div class="nav flex-column nav-pills faq-tabs gap-1" id="faqTabs" role="tablist" aria-orientation="vertical" aria-label="FAQ categories">
+          <button class="nav-link active" id="faq-tab-start" data-bs-toggle="pill" data-bs-target="#faq-pane-start" type="button" role="tab" aria-controls="faq-pane-start" aria-selected="true"><span>Getting started</span><small>3</small></button>
+          <button class="nav-link" id="faq-tab-limits" data-bs-toggle="pill" data-bs-target="#faq-pane-limits" type="button" role="tab" aria-controls="faq-pane-limits" aria-selected="false"><span>Limits and repayment</span><small>4</small></button>
+          <button class="nav-link" id="faq-tab-member" data-bs-toggle="pill" data-bs-target="#faq-pane-member" type="button" role="tab" aria-controls="faq-pane-member" aria-selected="false"><span>Membership and cost</span><small>4</small></button>
+          <button class="nav-link" id="faq-tab-security" data-bs-toggle="pill" data-bs-target="#faq-pane-security" type="button" role="tab" aria-controls="faq-pane-security" aria-selected="false"><span>Security and help</span><small>4</small></button>
+        </div>
+        </div>
+      </div>
+      <div class="col-lg-8 col-xl-9 reveal" style="--d:.1s">
+        <div class="faq-scroll" id="faqScroll" tabindex="-1">
+        <div class="tab-content" id="faqPanes">
+          <div class="tab-pane fade show active" id="faq-pane-start" role="tabpanel" aria-labelledby="faq-tab-start" tabindex="0">
+            <div class="accordion" id="faq-acc-start">
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq-start-0" aria-expanded="true" aria-controls="faq-start-0">What exactly is Earned Wage Access (EWA)?</button></h3>
+                <div id="faq-start-0" class="accordion-collapse collapse show" data-bs-parent="#faq-acc-start"><div class="accordion-body">Earned Wage Access is a benefit that lets you access a portion of the wages you have already earned during your current pay period, before payday. You are accessing money you’ve already worked for—no interest, no credit check to get an advance.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-start-1" aria-expanded="false" aria-controls="faq-start-1">How does Otis work?</button></h3>
+                <div id="faq-start-1" class="accordion-collapse collapse" data-bs-parent="#faq-acc-start"><div class="accordion-body">Securely connect the bank account where your pay arrives. Otis reviews your financial information to assess your eligibility. You can then view your available advance amount in the app and select how much you would like to access.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-start-2" aria-expanded="false" aria-controls="faq-start-2">Who can use Otis?</button></h3>
+                <div id="faq-start-2" class="accordion-collapse collapse" data-bs-parent="#faq-acc-start"><div class="accordion-body">Earned Wage Access is available to eligible consumers. Otis reviews your income and financial information to determine your eligibility and how much may be available to you.</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="faq-pane-limits" role="tabpanel" aria-labelledby="faq-tab-limits" tabindex="0">
+            <div class="accordion" id="faq-acc-limits">
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq-limits-0" aria-expanded="true" aria-controls="faq-limits-0">How is my available balance calculated?</button></h3>
+                <div id="faq-limits-0" class="accordion-collapse collapse show" data-bs-parent="#faq-acc-limits"><div class="accordion-body">Your available balance is calculated based on your bank statement. When you securely link your bank account, we analyze your recent statement activity to determine your earned wages and establish your available balance. Your starting limit is shown in the app and can grow with on-time repayments. No employer payroll integration is required.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-limits-1" aria-expanded="false" aria-controls="faq-limits-1">Can I raise my limit?</button></h3>
+                <div id="faq-limits-1" class="accordion-collapse collapse" data-bs-parent="#faq-acc-limits"><div class="accordion-body">After you successfully repay your advance on time, you may qualify for your next limit. For example, a $50 limit can move to $75 after one successful repayment, with $100 as a later step. Your own limit path is shown in the app.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-limits-2" aria-expanded="false" aria-controls="faq-limits-2">How do I repay my advance?</button></h3>
+                <div id="faq-limits-2" class="accordion-collapse collapse" data-bs-parent="#faq-acc-limits"><div class="accordion-body">On your scheduled date, the amount due is collected from your linked bank account. You can also repay early in the app.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-limits-3" aria-expanded="false" aria-controls="faq-limits-3">What happens if a repayment fails?</button></h3>
+                <div id="faq-limits-3" class="accordion-collapse collapse" data-bs-parent="#faq-acc-limits"><div class="accordion-body">If a repayment doesn’t go through, there’s no interest, no late fee, no collections and no credit reporting. You just can’t take another advance until it’s settled.</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="faq-pane-member" role="tabpanel" aria-labelledby="faq-tab-member" tabindex="0">
+            <div class="accordion" id="faq-acc-member">
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq-member-0" aria-expanded="true" aria-controls="faq-member-0">What does it cost?</button></h3>
+                <div id="faq-member-0" class="accordion-collapse collapse show" data-bs-parent="#faq-acc-member"><div class="accordion-body">Otis membership is $19.99 a month. There is no interest on advances.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-member-1" aria-expanded="false" aria-controls="faq-member-1">Do I need a membership to use Otis?</button></h3>
+                <div id="faq-member-1" class="accordion-collapse collapse" data-bs-parent="#faq-acc-member"><div class="accordion-body">Otis is free to download. A $19.99 monthly membership gives you Earned Wage Access when you’re eligible, with budgeting, goals, insights and reminders included. The membership fee applies whether or not you take an advance.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-member-2" aria-expanded="false" aria-controls="faq-member-2">When and how am I charged?</button></h3>
+                <div id="faq-member-2" class="accordion-collapse collapse" data-bs-parent="#faq-acc-member"><div class="accordion-body">Your membership is $19.99 each month, and the fee applies whether or not you take an advance. You can see your charge date and payment method under Membership in the app.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-member-3" aria-expanded="false" aria-controls="faq-member-3">How do I cancel my Otis membership?</button></h3>
+                <div id="faq-member-3" class="accordion-collapse collapse" data-bs-parent="#faq-acc-member"><div class="accordion-body">You can cancel your membership at any time by contacting our support team. Cancellation takes effect at the end of your current billing cycle, and you’ll continue to have access to member features until then. Any advance that hasn’t been repaid must be settled before your account can be closed.</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="faq-pane-security" role="tabpanel" aria-labelledby="faq-tab-security" tabindex="0">
+            <div class="accordion" id="faq-acc-security">
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq-security-0" aria-expanded="true" aria-controls="faq-security-0">How is my information protected?</button></h3>
+                <div id="faq-security-0" class="accordion-collapse collapse show" data-bs-parent="#faq-acc-security"><div class="accordion-body">Otis uses industry-standard encryption and security safeguards designed to protect your personal and financial information.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-security-1" aria-expanded="false" aria-controls="faq-security-1">Why can’t I connect my bank?</button></h3>
+                <div id="faq-security-1" class="accordion-collapse collapse" data-bs-parent="#faq-acc-security"><div class="accordion-body">Use your online banking login, not your card PIN, and complete any verification code your bank sends. If it still doesn’t work, please contact support and tell us your bank’s name.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-security-2" aria-expanded="false" aria-controls="faq-security-2">What should I do if I suspect fraud on my account?</button></h3>
+                <div id="faq-security-2" class="accordion-collapse collapse" data-bs-parent="#faq-acc-security"><div class="accordion-body">If you notice any unauthorized activity or suspect fraud, contact support immediately and also notify your bank. We recommend changing your password and monitoring your account activity closely until the matter is resolved.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-security-3" aria-expanded="false" aria-controls="faq-security-3">How do I file a complaint?</button></h3>
+                <div id="faq-security-3" class="accordion-collapse collapse" data-bs-parent="#faq-acc-security"><div class="accordion-body">Please contact support and let us know. Provide as much detail as possible, including dates, amounts, and any relevant screenshots. We aim to investigate and respond to complaints within 5–10 business days.</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+        <div class="support-card d-flex flex-column flex-sm-row gap-3 align-items-sm-center mt-4">
+          <span class="ico-box flex-shrink-0" style="background:rgba(255,255,255,.1);color:#fff"><i class="bi bi-chat-dots"></i></span>
+          <div>
+            <h3 class="mb-1">Get in touch</h3>
+            <p class="mb-0 small">Have a question or need help with your account? Our support team is available Monday to Friday, 9:00 AM to 6:00 PM ET.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING (mist, layout from the original site) ============ -->
+<section class="sec sec-mist" id="pricing" aria-labelledby="h-pr">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 reveal">
+        <p class="eyebrow">The price</p>
+        <h2 class="h-lg mb-3" id="h-pr">Simple pricing</h2>
+        <p class="lead mb-4">One monthly membership. No interest on advances.</p>
+        <article class="card-soft price-card">
+          <h3 class="h6 text-grey mb-2">Membership</h3>
+          <p class="price-n mb-4">$19.99 <small>/ month</small></p>
+          <ul class="price-list list-unstyled mb-4">
+            <li><i class="bi bi-check-circle-fill"></i>Earned Wage Access when you&#8217;re eligible</li>
+            <li><i class="bi bi-check-circle-fill"></i>Budgeting, goals and insights</li>
+            <li><i class="bi bi-check-circle-fill"></i>Reminders</li>
+            <li><i class="bi bi-check-circle-fill"></i>Member offers</li>
+          </ul>
+          <p class="small text-grey mb-4">The membership fee applies whether or not you take an advance.</p>
+          <a class="btn btn-primary btn-lg w-100" href="#get">Get Otis</a>
+        </article>
+      </div>
+      <div class="col-lg-7">
+        <div class="pr-mock" aria-hidden="true">
+          <div class="pm-bg"></div>
+          <div class="pm-ring"></div>
+          <div class="pm-glow"></div>
+          <div class="pm-l" style="left:1%;top:22%;width:35%;z-index:1;transform:rotate(-9deg)"><div class="pm-fix"><img src="assets/phone-budget.webp" width="756" height="1636" alt="" loading="lazy"></div></div>
+          <div class="pm-l" style="right:1%;top:20%;width:35%;z-index:1;transform:rotate(9deg)"><div class="pm-fix"><img src="assets/phone-offers.webp" width="756" height="1636" alt="" loading="lazy"></div></div>
+          <div class="pm-l" style="left:27%;top:5%;width:46%;z-index:3"><div class="pm-fix"><img src="assets/phone-dashboard.webp" width="756" height="1636" alt="" loading="lazy"></div></div>
+          <div class="pm-l" style="left:-1%;top:5%;z-index:4"><div class="pm-fix"><div class="pm-chip"><span class="pm-ck"><i class="bi bi-check-lg"></i></span><span><small>Membership</small><b>$19.99 <em>/ month</em></b></span></div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ============ CTA (dark) ============ -->
+<section class="sec sec-light" id="get" data-bs-theme="dark" aria-labelledby="h-fi" style="padding-top:clamp(56px,6vw,88px);padding-bottom:clamp(56px,6vw,88px)">
+  <div class="container">
+    <div class="cta-panel reveal">
+      <div class="row align-items-center g-0">
+        <div class="col-lg-6 p-4 p-md-5">
+          <div class="p-lg-4">
+            <h2 class="h-lg text-white mb-3" id="h-fi">Let Otis have you covered.</h2>
+            <p class="lead mb-4" style="max-width:26rem">Download Otis to see your limit, plan your month and find offers.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="store" href="#get"><i class="bi bi-apple"></i><span><small>Download on the</small><b>App Store</b></span></a>
+              <a class="store" href="#get"><i class="bi bi-google-play"></i><span><small>Get it on</small><b>Google Play</b></span></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex align-items-end">
+          <div class="cta-stage w-100">
+            <span class="cta-glow" aria-hidden="true"></span>
+            <span class="cta-ring" aria-hidden="true"></span>
+            <span class="cta-ring r2" aria-hidden="true"></span>
+            <div class="cta-ph cta-l"><img src="assets/phone-budget.webp" width="756" height="1636" alt="Otis Budget screen" loading="lazy"></div>
+            <div class="cta-ph cta-r"><img src="assets/phone-offers.webp" width="756" height="1636" alt="Otis Offers screen" loading="lazy"></div>
+            <div class="cta-ph cta-m"><img src="assets/phone-dashboard.webp" width="756" height="1636" alt="Otis dashboard with a qualified limit of $200" loading="lazy"></div>
+            <div class="cta-chip c1"><i class="bi bi-lightning-charge-fill"></i><span><small>Qualified limit</small><b>$200.00</b></span></div>
+            <div class="cta-chip c2"><i class="bi bi-shield-check"></i><span><small>Advances</small><b>No interest</b></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <div id="footer-placeholder"></div>
+</main>
+
+<!-- ============ FOOTER (dark) ============ -->
+
+
+<a href="#home" class="back-top" id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/advance.js"></script>
+<script src="component.js"></script>
 </body>
-
 </html>

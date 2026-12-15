@@ -35,5 +35,11 @@
     });
     pane.append(acc); panes.append(pane);
   });
+  /* picking another category: if the top of the answers has scrolled out of view, bring it back just under the header */
+  tabs.addEventListener('shown.bs.tab', () => {
+    const lay = $('#fq-layout'), hdr = document.getElementById('hdr'), bar = innerWidth <= 900 ? $('.fq-side').offsetHeight : 0;
+    const top = lay.getBoundingClientRect().top + scrollY - hdr.offsetHeight - bar - 16;
+    if (scrollY > top) scrollTo({top: Math.max(0, top), behavior: 'instant'});
+  });
   $('#fq-support-desc').textContent = 'Have a question, need help with your account, or just want to say hello?' + (SITE.supportHours ? ' Our support team is happy to help.' : ' Our support team is available Monday through Friday, 9:00 AM to 6:00 PM ET.');
 })();
