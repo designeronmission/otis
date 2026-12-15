@@ -50,7 +50,7 @@ const footerHTML = `
     </div>
     <div class="ft-bar d-flex flex-column flex-md-row justify-content-between gap-2">
       <span>&#169; <span id="yr">2026</span> Otis. All rights reserved.</span>
-      <span>Paiio is not a bank.</span>
+      <span>Otis is not a bank.</span>
     </div>
   </div>
 </footer>
