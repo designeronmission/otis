@@ -1,7 +1,7 @@
 const headerHTML = `
 <nav class="navbar navbar-expand-lg fixed-top site-nav" id="mainNav" data-bs-theme="dark" aria-label="Main">
   <div class="container">
-    <a class="navbar-brand me-lg-4" href="#home" aria-label="Otis, has you covered. Home"><img src="assets/logo.webp" alt="Otis, has you covered." width="520" height="340"></a>
+    <a class="navbar-brand me-lg-4" href="#home" aria-label="Otis, has you covered. Home"><img src="assets/headerlogo.png" alt="Otis, has you covered." width="520" height="340"></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPanel" aria-controls="navPanel" aria-expanded="false" aria-label="Toggle menu"><span class="navbar-toggler-icon"></span></button>
     <div class="collapse navbar-collapse" id="navPanel">
       <ul class="navbar-nav ms-lg-auto gap-lg-1">
@@ -13,7 +13,7 @@ const headerHTML = `
         <li class="nav-item"><a class="nav-link" href="index.html#faq">FAQ</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
       </ul>
-      <a class="btn btn-primary mt-2 mt-lg-0 ms-lg-3" href="index.html#get">Get Otis</a>
+      <a class="btn btn-primary mt-2 mt-lg-0 ms-lg-3" href="index.html#get">Get Started</a>
     </div>
   </div>
 </nav>
@@ -26,7 +26,7 @@ const footerHTML = `
   <div class="container">
     <div class="row g-5">
       <div class="col-lg-4">
-        <img src="assets/logo.webp" width="520" height="340" alt="Otis, has you covered." style="height:64px;width:auto" class="mb-3">
+        <img src="assets/headerlogo.png" width="520" height="340" alt="Otis, has you covered." style="height:64px;width:auto" class="mb-3">
         <p class="mb-0" style="max-width:26rem">Earned wage access and financial wellness tools to help you plan your month, save toward goals and find offers.</p>
       </div>
       <div class="col-6 col-lg-2 offset-lg-1">

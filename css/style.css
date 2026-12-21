@@ -27,7 +27,8 @@
 
 :root {
   --ink: #021536;
-  --nav-h: 89px;   /* height of the sticky navbar, used to park sticky parts just below it */
+  --nav-h: 89px;
+  /* height of the sticky navbar, used to park sticky parts just below it */
   --ink-2: #010E27;
   --navy: #032357;
   --navy-2: #0A2B5F;
@@ -187,7 +188,7 @@ img {
 }
 
 .site-nav .navbar-brand img {
-  height: 60px;
+  height: 80px;
   width: auto;
   display: block
 }
@@ -340,7 +341,7 @@ img {
 /* ---------- Hero ---------- */
 .hero {
   background: radial-gradient(900px 560px at 82% -4%, rgba(47, 107, 255, .38), transparent 62%), radial-gradient(620px 420px at 0% 100%, rgba(255, 108, 1, .13), transparent 62%), var(--ink);
-  padding: clamp(56px, 4vw, 104px) 0 clamp(120px, 12vw, 168px);
+  padding: calc(var(--nav-h) + clamp(1px, 1vw, 1px)) 0 clamp(40px, 5vw, 72px);
   position: relative;
   overflow: hidden
 }
@@ -2183,7 +2184,7 @@ img {
   line-height: 1.7;
   color: #7B8EB5;
   margin-bottom: .7rem;
- /*  max-width: 980px */
+  /*  max-width: 980px */
 }
 
 .ft-bar {
@@ -2369,7 +2370,7 @@ img {
 
 .site-nav .nav-link.active {
   color: #fff;
- /*  background: linear-gradient(180deg, rgba(61, 220, 196, .18), rgba(61, 220, 196, .07));
+  /*  background: linear-gradient(180deg, rgba(61, 220, 196, .18), rgba(61, 220, 196, .07));
   box-shadow: inset 0 0 0 1px rgba(61, 220, 196, .38) */
 }
 
@@ -2637,52 +2638,592 @@ img {
 }
 
 /* ---------- How your advance works (limit path) ---------- */
-.adv-m{position:relative;z-index:1;width:100%;max-width:340px;color:#fff;display:flex;flex-direction:column;gap:.7rem}
-.adv-m .ring{width:84px;height:84px;flex:none;border-radius:50%;border:3px solid var(--orange);display:grid;place-items:center;text-align:center;box-shadow:inset 0 0 0 7px rgba(255,255,255,.04)}
-.adv-m .ring small{display:block;font-size:.58rem;font-weight:600;color:#cfe0ff;line-height:1}
-.adv-m .ring b{font-family:var(--font-head);font-size:1.45rem;line-height:1.15}
-.adv-m .top{display:flex;align-items:center;gap:1rem}
-.adv-m h4{font-family:var(--font-head);font-size:1.05rem;color:#fff;margin:0 0 .15rem}
-.adv-m p{margin:0;font-size:.8rem;color:#cfe0ff}
-.adv-m .msg{color:var(--orange-hi);font-weight:700;font-size:.82rem;text-align:center}
-.adv-fund{display:flex;align-items:center;gap:.7rem;background:#fff;border:2px solid transparent;border-radius:14px;padding:.6rem .8rem;color:var(--navy);font-size:.78rem}
-.adv-fund i{font-size:1.1rem;color:var(--orange)}
-.adv-fund b{display:block;font-family:var(--font-head);font-size:.86rem}
-.adv-fund span{color:#6b7893}
-.adv-fund.on{border-color:var(--orange)}
-.adv-fund .dot{margin-left:auto;width:18px;height:18px;border-radius:50%;border:2px solid #cdd8e6;flex:none}
-.adv-fund.on .dot{border-color:var(--orange);background:radial-gradient(var(--orange) 45%,#fff 50%)}
-.adv-cta{background:var(--orange);color:#fff;font-family:var(--font-head);font-weight:600;font-size:.86rem;text-align:center;border-radius:14px;padding:.7rem}
-.adv-path{display:flex;justify-content:space-between;position:relative}
-.adv-path::before{content:"";position:absolute;left:8%;right:8%;top:16px;height:2px;background:rgba(255,255,255,.18)}
-.adv-nd{position:relative;z-index:1;width:16.66%;text-align:center;font-size:.7rem;color:#9db6e6}
-.adv-nd span{display:grid;place-items:center;width:32px;height:32px;margin:0 auto .3rem;border-radius:50%;background:#1a3566;font-size:.85rem;transition:.4s}
-.adv-nd.done span{background:#34d399;color:#04301f}
-.adv-nd.done{color:#6ee7b7}
-.adv-nd.now span{background:var(--ink);color:var(--orange);box-shadow:0 0 0 2px var(--orange)}
-.adv-nd.now{color:#fff;font-weight:700}
-.adv-nd.next span{background:transparent;border:2px dashed var(--orange);color:var(--orange)}
+.adv-m {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 340px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: .7rem
+}
+
+.adv-m .ring {
+  width: 84px;
+  height: 84px;
+  flex: none;
+  border-radius: 50%;
+  border: 3px solid var(--orange);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  box-shadow: inset 0 0 0 7px rgba(255, 255, 255, .04)
+}
+
+.adv-m .ring small {
+  display: block;
+  font-size: .58rem;
+  font-weight: 600;
+  color: #cfe0ff;
+  line-height: 1
+}
+
+.adv-m .ring b {
+  font-family: var(--font-head);
+  font-size: 1.45rem;
+  line-height: 1.15
+}
+
+.adv-m .top {
+  display: flex;
+  align-items: center;
+  gap: 1rem
+}
+
+.adv-m h4 {
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+  color: #fff;
+  margin: 0 0 .15rem
+}
+
+.adv-m p {
+  margin: 0;
+  font-size: .8rem;
+  color: #cfe0ff
+}
+
+.adv-m .msg {
+  color: var(--orange-hi);
+  font-weight: 700;
+  font-size: .82rem;
+  text-align: center
+}
+
+.adv-fund {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  background: #fff;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  padding: .6rem .8rem;
+  color: var(--navy);
+  font-size: .78rem
+}
+
+.adv-fund i {
+  font-size: 1.1rem;
+  color: var(--orange)
+}
+
+.adv-fund b {
+  display: block;
+  font-family: var(--font-head);
+  font-size: .86rem
+}
+
+.adv-fund span {
+  color: #6b7893
+}
+
+.adv-fund.on {
+  border-color: var(--orange)
+}
+
+.adv-fund .dot {
+  margin-left: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #cdd8e6;
+  flex: none
+}
+
+.adv-fund.on .dot {
+  border-color: var(--orange);
+  background: radial-gradient(var(--orange) 45%, #fff 50%)
+}
+
+.adv-cta {
+  background: var(--orange);
+  color: #fff;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: .86rem;
+  text-align: center;
+  border-radius: 14px;
+  padding: .7rem
+}
+
+.adv-path {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-top: 20px
+}
+
+.adv-path::before {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  top: 16px;
+  height: 2px;
+  background: rgba(255, 255, 255, .18)
+}
+
+.adv-nd {
+  position: relative;
+  z-index: 1;
+  width: 16.66%;
+  text-align: center;
+  font-size: .7rem;
+  color: #9db6e6
+}
+
+.adv-nd span {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin: 0 auto .3rem;
+  border-radius: 50%;
+  background: #1a3566;
+  font-size: .85rem;
+  transition: .4s
+}
+
+.adv-nd.done span {
+  background: #34d399;
+  color: #04301f
+}
+
+.adv-nd.done {
+  color: #6ee7b7
+}
+
+.adv-nd.now span {
+  background: var(--ink);
+  color: var(--orange);
+  box-shadow: 0 0 0 2px var(--orange)
+}
+
+.adv-nd.now {
+  color: #fff;
+  font-weight: 700
+}
+
+.adv-nd.next span {
+  background: transparent;
+  border: 2px dashed var(--orange);
+  color: var(--orange)
+}
+
 /* ladder panel */
-.adv-ladder{background:linear-gradient(160deg,var(--navy-2),var(--ink));border-radius:28px;padding:clamp(1.5rem,4vw,3rem);margin-top:3rem;color:#B7C6E4;position:relative;overflow:hidden}
-.adv-ladder::after{content:"";position:absolute;inset:0;background:radial-gradient(closest-side at 85% 15%,rgba(77,139,255,.25),transparent);pointer-events:none}
-.adv-ladder>*{position:relative;z-index:1}
-.adv-ladder h3{color:#fff;font-family:var(--font-head)}
-.adv-ladder .eyebrow{color:var(--orange-hi)}
-.adv-points{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.8rem}
-.adv-points li{display:flex;gap:.8rem;align-items:flex-start}
-.adv-points i{flex:none;width:30px;height:30px;border-radius:50%;background:rgba(255,108,1,.16);color:var(--orange-hi);display:grid;place-items:center;font-size:.9rem}
-.adv-live{background:rgba(2,14,39,.55);border:1px solid #1C3A6E;border-radius:24px;padding:1.4rem;color:#fff}
-.adv-live .adv-m{max-width:none}
-.adv-live .ring{width:104px;height:104px;transition:transform .35s}
-.adv-live .ring b{font-size:1.9rem}
-.adv-live .ring.pop{transform:scale(1.08)}
-.adv-stats{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:16px;padding:.7rem .3rem;text-align:center;color:#8592ab;font-size:.72rem}
-.adv-stats b{display:block;color:var(--navy);font-size:1rem}
-.adv-stats b.warn{color:#e64a00}
-.adv-pill{display:inline-block;margin-top:.5rem;font-size:.7rem;font-weight:700;padding:.2rem .65rem;border-radius:99px;background:rgba(255,108,1,.18);color:#ffb27a}
-.adv-pill.ok{background:rgba(52,211,153,.18);color:#6ee7b7}
-.adv-bars{display:flex;align-items:flex-end;gap:.5rem;height:70px;margin-top:.2rem}
-.adv-bars i{flex:1;border-radius:6px 6px 2px 2px;background:#1a3566;transition:.5s}
-.adv-bars i.on{background:linear-gradient(180deg,var(--orange),var(--orange-hi))}
-@media(max-width:480px){.adv-nd{font-size:.62rem}.adv-nd span{width:26px;height:26px;font-size:.7rem}.adv-path::before{top:13px}}
-.h-md{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2}
+.adv-ladder {
+  background: linear-gradient(160deg, var(--navy-2), var(--ink));
+  border-radius: 28px;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  margin-top: 3rem;
+  color: #B7C6E4;
+  position: relative;
+  overflow: hidden
+}
+
+.adv-ladder::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(closest-side at 85% 15%, rgba(77, 139, 255, .25), transparent);
+  pointer-events: none
+}
+
+.adv-ladder>* {
+  position: relative;
+  z-index: 1
+}
+
+.adv-ladder h3 {
+  color: #fff;
+  font-family: var(--font-head)
+}
+
+.adv-ladder .eyebrow {
+  color: var(--orange-hi)
+}
+
+.adv-points {
+  list-style: none;
+  padding: 0;
+  margin: 1.2rem 0 0;
+  display: grid;
+  gap: .8rem
+}
+
+.adv-points li {
+  display: flex;
+  gap: .8rem;
+  align-items: flex-start
+}
+
+.adv-points i {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(255, 108, 1, .16);
+  color: var(--orange-hi);
+  display: grid;
+  place-items: center;
+  font-size: .9rem
+}
+
+.adv-live {
+  background: rgba(2, 14, 39, .55);
+  border: 1px solid #1C3A6E;
+  border-radius: 24px;
+  padding: 1.4rem;
+  color: #fff
+}
+
+.adv-live .adv-m {
+  max-width: none
+}
+
+.adv-live .ring {
+  width: 104px;
+  height: 104px;
+  transition: transform .35s
+}
+
+.adv-live .ring b {
+  font-size: 1.9rem
+}
+
+.adv-live .ring.pop {
+  transform: scale(1.08)
+}
+
+.adv-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #fff;
+  border-radius: 16px;
+  padding: .7rem .3rem;
+  text-align: center;
+  color: #8592ab;
+  font-size: .72rem
+}
+
+.adv-stats b {
+  display: block;
+  color: var(--navy);
+  font-size: 1rem
+}
+
+.adv-stats b.warn {
+  color: #e64a00
+}
+
+.adv-pill {
+  display: inline-block;
+  margin-top: .5rem;
+  font-size: .7rem;
+  font-weight: 700;
+  padding: .2rem .65rem;
+  border-radius: 99px;
+  background: rgba(255, 108, 1, .18);
+  color: #ffb27a
+}
+
+.adv-pill.ok {
+  background: rgba(52, 211, 153, .18);
+  color: #6ee7b7
+}
+
+.adv-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: .5rem;
+  height: 70px;
+  margin-top: .2rem
+}
+
+.adv-bars i {
+  flex: 1;
+  border-radius: 6px 6px 2px 2px;
+  background: #1a3566;
+  transition: .5s
+}
+
+.adv-bars i.on {
+  background: linear-gradient(180deg, var(--orange), var(--orange-hi))
+}
+
+@media(max-width:480px) {
+  .adv-nd {
+    font-size: .62rem
+  }
+
+  .adv-nd span {
+    width: 26px;
+    height: 26px;
+    font-size: .7rem
+  }
+
+  .adv-path::before {
+    top: 13px
+  }
+}
+
+.h-md {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1.2
+}
+
+/* ==========================================================================
+   TYPE SCALE + UI POLISH  (single source of truth for text sizes)
+   --------------------------------------------------------------------------
+   Change a size here and it changes everywhere on the page.
+
+     --fs-xs    13px  captions, legal text, notes, chart keys
+     --fs-sm    15px  labels: eyebrow, ticks, footer links, tour descriptions
+     --fs-base  16px  ALL running paragraphs (cards, lists, FAQ answers, footer)
+     --fs-lead  18px  section intro paragraphs (the one .lead size, everywhere)
+     --fs-h6    18px  small card titles
+     --fs-h5    20px  card / step titles
+     --fs-h-md  fluid sub-section heading
+     --fs-h-lg  fluid section heading
+     --fs-h-xl  fluid hero heading
+   ========================================================================== */
+:root {
+  --fs-xs: .8125rem;
+  --fs-sm: .9375rem;
+  --fs-base: 1rem;
+  --fs-lead: 1.125rem;
+  --fs-h6: 1.125rem;
+  --fs-h5: 1.25rem;
+  --fs-h-md: clamp(1.5rem, 2.6vw, 2rem);
+  --fs-h-lg: clamp(1.875rem, 3.4vw, 2.75rem);
+  --fs-h-xl: clamp(2.5rem, 5.2vw, 4.25rem);
+
+  --lh-body: 1.7;
+  --lh-tight: 1.2;
+  --nav-h: 89px;
+}
+
+body {
+  font-size: var(--fs-base);
+  line-height: var(--lh-body);
+}
+
+/* ----- headings ----- */
+.h-xl {
+  font-size: var(--fs-h-xl);
+  line-height: 1.06;
+}
+
+.h-lg {
+  font-size: var(--fs-h-lg);
+  line-height: 1.12;
+}
+
+.h-md {
+  font-size: var(--fs-h-md);
+  line-height: var(--lh-tight);
+}
+
+.h5,
+h5 {
+  font-size: var(--fs-h5);
+  line-height: var(--lh-tight);
+}
+
+.h6,
+h6 {
+  font-size: var(--fs-h6);
+  line-height: var(--lh-tight);
+}
+
+/* ----- paragraphs: two sizes only, lead (intros) and base (everything else) -----
+   Plain <p> and <li> inherit the 16px body size, so only the exceptions are set here.
+   (Phone mock-ups keep their own scaled sizes on purpose.) */
+.lead {
+  font-size: var(--fs-lead);
+  line-height: var(--lh-body);
+  font-weight: 400;
+}
+
+.accordion-body,
+.facts-list li,
+.price-list li,
+.adv-points li {
+  font-size: var(--fs-base);
+  line-height: var(--lh-body);
+}
+
+/* ----- small text: labels (sm) and captions / legal (xs) ----- */
+.eyebrow,
+.hero .checks li,
+.tour-nav .desc,
+.tour-cap p {
+  font-size: var(--fs-sm);
+}
+
+.eyebrow {
+  line-height: 1.4;
+}
+
+.hero .checks li {
+  line-height: 1.4;
+}
+
+.tour-nav .desc {
+  line-height: 1.55;
+}
+
+.note-small,
+.pay-scale span,
+.key span,
+.ft-disclosure p,
+.ft-bar span,
+.badge,
+.store small,
+.price-card p.small {
+  font-size: var(--fs-xs);
+  line-height: 1.6;
+}
+
+/* the price footnote is a real sentence, keep it readable */
+.price-card p.small {
+  font-size: var(--fs-sm);
+}
+
+.tour-hint {
+  font-size: var(--fs-sm);
+}
+
+/* ----- titles inside cards and lists ----- */
+.card-soft h3.h5,
+.step-title,
+.price-card h3 {
+  line-height: var(--lh-tight);
+}
+
+.facts-list b,
+.tour-txt b,
+.tour-cap b,
+.accordion-button,
+.support-card h3 {
+  font-size: var(--fs-h6);
+  line-height: 1.3;
+}
+
+.faq-tabs .nav-link {
+  font-size: var(--fs-base);
+}
+
+.faq-tabs small {
+  font-size: var(--fs-xs);
+}
+
+.accordion-body {
+  font-size: var(--fs-base);
+  line-height: var(--lh-body);
+}
+
+.price-n {
+  font-size: clamp(2.75rem, 5vw, 3.5rem);
+}
+
+.price-n small {
+  font-size: var(--fs-base);
+}
+
+/* ----- buttons ----- */
+.btn {
+  --bs-btn-font-size: var(--fs-base);
+}
+
+.btn-lg {
+  --bs-btn-font-size: 1.0625rem;
+}
+
+.site-nav .btn,
+.site-nav .nav-link {
+  font-size: var(--fs-base);
+}
+
+.store b {
+  font-size: 1.0625rem;
+}
+
+/* ----- footer ----- */
+.site-footer p {
+  font-size: var(--fs-base);
+  line-height: var(--lh-body);
+}
+
+.site-footer li,
+.site-footer a {
+  font-size: var(--fs-sm);
+}
+
+.site-footer .ft-disclosure p {
+  font-size: var(--fs-xs);
+  line-height: 1.6;
+}
+
+/* ----- footer headings ----- */
+.site-footer h2 {
+  font-size: var(--fs-base);
+}
+
+/* ----- layout polish ----- */
+/* the hero used to keep room for the facts card that is now commented out */
+.hero {
+  padding: calc(var(--nav-h) + clamp(1px, 1vw, 1px)) 0 clamp(40px, 5vw, 72px);
+}
+
+/* shorter min-height so the FAQ does not leave a hole above "Get in touch" */
+.faq-scroll {
+  min-height: min(400px, 60vh);
+}
+
+/* logo: 80px on desktop as set, smaller on phones/tablets so the bar stays slim */
+@media (max-width: 991.98px) {
+  .site-nav .navbar-brand img {
+    height: 56px;
+  }
+}
+
+/* navbar height drives every sticky offset (measured: 109px desktop, 85px below 992px) */
+:root {
+  --nav-h: 109px;
+}
+
+@media (max-width: 991.98px) {
+  :root {
+    --nav-h: 85px;
+  }
+}
+
+section[id],
+header[id] {
+  scroll-margin-top: var(--nav-h);
+}
+
+.js .tour-sticky {
+  top: var(--nav-h);
+  height: calc(100vh - var(--nav-h));
+  height: calc(100svh - var(--nav-h));
+}
+
+@media (max-width: 991.98px) {
+  .js .tour-sticky {
+    top: auto;
+    height: auto;
+  }
+}
