@@ -3184,7 +3184,8 @@ h6 {
 /* ----- layout polish ----- */
 /* the hero used to keep room for the facts card that is now commented out */
 .hero {
-  padding: calc(var(--nav-h) + clamp(1px, 1vw, 1px)) 0 clamp(40px, 5vw, 72px);
+padding: calc(var(--nav-h) + clamp(1px, 1vw, 14px)) 0 clamp(40px, 5vw, 72px);
+
 }
 
 /* shorter min-height so the FAQ does not leave a hole above "Get in touch" */
